@@ -6,7 +6,7 @@ Organizing your VS Code extensions by development task helps avoid having extens
       1. Open VS Code.
       1. To invoke the command palette, press Cmd+Shift+P (macOS) or Ctrl+Shift+P (Linux).
       1. Run the command **Shell command: Install 'code' command in PATH**.
-      [[https://github.com/forcedotcom/salesforcedx-vscode/wiki/images/invoke_shell_command.png|From the command palette, choose Shell command: Install 'code' command in PATH]]  
+      ![From the command palette, choose Shell command: Install 'code' command in PATH](https://github.com/forcedotcom/salesforcedx-vscode/wiki/images/invoke_shell_command.png)  
 
             This command lets you invoke `code` directly from your favorite terminal.
       1. In your favorite terminal, open your shell’s startup script.  
