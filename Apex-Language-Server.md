@@ -20,6 +20,8 @@ Please consult the [README](https://github.com/forcedotcom/salesforcedx-vscode/b
 
 In the VS Code menu bar, select View > Extensions. Ensure that the "Apex Code Editor for Visual Studio Code" has been installed.
 
+![Apex Code Editor extension](images/apex-code-editor-extension.png)  
+
 ### Is the Apex Language Server Active?
 
 In the VS Code menu bar, select View > Output and select "Apex Language Server" from the dropdown menu on the right hand side. If you don't see an entry for the "Apex Language Server", it means that it did not activate. 
@@ -35,6 +37,8 @@ If you have checked all of the above and nothing is working, please check to see
 ### Are there any errors from the Apex Language Server?
 
 If the Apex Language Server has activated, you can check its output to see if there are any errors. In the VS Code menu bar, select View > Output. Select "Apex Language Server" and see if there are any errors.
+
+![Apex Language Server Output](images/apex-language-server-output.png)
 
 ### Can I try clearing the cache?
 
