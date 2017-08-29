@@ -1,56 +1,56 @@
 # Introduction
 
-The Apex Language Server is an IDE-agnostic way for tools to access code-editing capabilities, such as code completion, go to definition, find all usage, and refactoring. It provides a powerful way for our Salesforce DX Tools for VS Code to implement an Apex analyzer that’s also accessible to other IDEs.
+The Apex Language Server is an IDE-agnostic way for tools to access code-editing capabilities such as code completion, go to definition, find all usage, and refactoring. It provides a powerful way for our Salesforce DX Tools for VS Code to implement an Apex analyzer that’s also accessible to other IDEs.
 
-The Apex Language Server is an implementation of the Language Server Protocol 3.0 [specification](https://github.com/Microsoft/language-server-protocol/blob/master/protocol.md). The Language Server Protocol allows a tool (in this case, VS Code) to communicate with a language smartness provider (the server). We built the Apex Language Server using this common specification to enable our tooling partners to use it to improve the smartness of their tools.
+The Apex Language Server is an implementation of the Language Server Protocol 3.0 [specification](https://github.com/Microsoft/language-server-protocol/blob/master/protocol.md). The Language Server Protocol allows a tool (in this case, VS Code) to communicate with a language smartness provider (the server). We built the Apex Language Server using this common specification to enable our tooling partners to improve the smartness of their tools.
 
 # For Consumers
 
 ## Installation
 
-It is recommended that you install the VS Code Extension Pack at the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=salesforce.salesforcedx-vscode), which will also include the Apex Language Server and its integration with VS Code.
+We recommend that you install the VS Code Extension Pack from the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=salesforce.salesforcedx-vscode). The extension pack includes the Apex Language Server and its integration with VS Code.
 
 ## Usage
 
-Please consult the [README](https://github.com/forcedotcom/salesforcedx-vscode/blob/develop/packages/salesforcedx-vscode-apex/README.md), which is also mirrored at the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=salesforce.salesforcedx-vscode-apex)
+See the [README](https://github.com/forcedotcom/salesforcedx-vscode/blob/develop/packages/salesforcedx-vscode-apex/README.md). The same content is provided in the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=salesforce.salesforcedx-vscode-apex).
 
 ## Troubleshooting
 
-### Do you have the salesforce.salesforcedx-vscode-apex extension installed?
+### How do I know if the salesforce.salesforcedx-vscode-apex extension is installed?
 
-In the VS Code menu bar, select View > Extensions. Ensure that the "Apex Code Editor for Visual Studio Code" has been installed.
+In the VS Code menu bar, select View > Extensions. If the extension is installed, you will see "Apex Code Editor for Visual Studio Code" on the left.
 
 ![Apex Code Editor extension](images/apex-code-editor-extension.png)  
 
-### Is the Apex Language Server Active?
+### Is the Apex Language Server active?
 
-In the VS Code menu bar, select View > Output and select "Apex Language Server" from the dropdown menu on the right hand side. If you don't see an entry for the "Apex Language Server", it means that it did not activate. 
+In the VS Code menu bar, select View > Output and select "Apex Language Server" from the drop-down list on the right. If you don't see an entry for the "Apex Language Server" in the drop-down list, it did not activate. 
 
-There are several things that you can check:
+If the Apex Language Server did not activate, ensure that you've:
 
-1. Ensure that you are opening a Salesforce DX project that has a valid sfdx-project.json.
-1. Ensure that the Salesforce DX project is opened as a top-level folder.
-1. Ensure that you have Java 1.8 installed (you will see a warning if you do not).
+1. Opened a Salesforce DX project that has a valid `sfdx-project.json` file.
+1. Opened the Salesforce DX project as a top-level folder.
+1. Installed Java 1.8; you will see a warning if it's not installed.
 
-If you have checked all of the above and nothing is working, please check to see if there are any errors in VS Code itself. In the VS Code menu bar, select Help > Toggle Developer Tools. Check the console to see if there are any relevant details.
+If you've checked all of the above and nothing is working, check for errors in VS Code itself. In the VS Code menu bar, select Help > Toggle Developer Tools, click Console, and search for relevant messages.
 
 ### Are there any errors from the Apex Language Server?
 
-If the Apex Language Server has activated, you can check its output to see if there are any errors. In the VS Code menu bar, select View > Output. Select "Apex Language Server" and see if there are any errors.
+If the Apex Language Server has activated, you can check its output to see if there are any errors. In the VS Code menu bar, select View > Output, select "Apex Language Server" from the drop-down list, and view the messages.
 
 ![Apex Language Server Output](images/apex-language-server-output.png)
 
-### Can I try clearing the cache?
+### How can I try clearing the cache?
 
-You can try clearing the <your-project>/.sfdx/tools/apex.db file and restarting VS Code.
+Try clearing the <your-project>/.sfdx/tools/apex.db file and restarting VS Code.
 
 # For Developers
 
-If you are a developer looking to integrate with the Apex Language Server, you can do so by using the .jar at https://github.com/forcedotcom/salesforcedx-vscode/blob/develop/packages/salesforcedx-vscode-apex/out/apex-jorje-lsp.jar. 
+If you are a developer looking to integrate with the Apex Language Server, use the [apex-jorje-lsp.jar](https://github.com/forcedotcom/salesforcedx-vscode/blob/develop/packages/salesforcedx-vscode-apex/out/apex-jorje-lsp.jar) file. 
 
-Please consult the file [languageServer.ts](https://github.com/forcedotcom/salesforcedx-vscode/blob/develop/packages/salesforcedx-vscode-apex/src/languageServer.ts) for a sample of how to initialize and communicate with the Apex Language Server.
+See the [languageServer.ts](https://github.com/forcedotcom/salesforcedx-vscode/blob/develop/packages/salesforcedx-vscode-apex/src/languageServer.ts) file for an example of initializing and communicating with the Apex Language Server.
 
-For more information, consult the following resources:
+For more information, consult these resources:
 
 * [Language Server Protocol Specification](https://github.com/Microsoft/language-server-protocol)
 * [Language Server Protocol - Eclipse Newsletter May 2017](http://www.eclipse.org/community/eclipse_newsletter/2017/may/article1.php)
