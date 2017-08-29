@@ -40,9 +40,9 @@ If the Apex Language Server has activated, you can check its output to see if th
 
 ![Apex Language Server Output](images/apex-language-server-output.png)
 
-### How can I try clearing the cache?
+### How can I clear the cache?
 
-Try clearing the `PROJECT_DIR/.sfdx/tools/apex.db` file and restarting VS Code.
+Delete the `PROJECT_DIR/.sfdx/tools/apex.db` file and restart VS Code.
 
 # For Developers
 
