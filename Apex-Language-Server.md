@@ -34,6 +34,16 @@ If the Apex Language Server did not activate, ensure that you've:
 
 If you've checked all of the above and nothing is working, check for errors in VS Code itself. In the VS Code menu bar, select Help > Toggle Developer Tools, click Console, and search for relevant messages.
 
+### How do I configure the version Java that is used for the Apex Language Server?
+
+By default, VS Code will attempt to locate your local installation of Java. However, if VS Code cannot locate your Java installation , or if you want to use a different installation, you can change the `salesforcedx-vscode-apex.java.home` setting.
+
+1. Select Code > Preferences > Settings (if you are on a Mac) or File > Preferences > Settings if you are on Linux or Windows.
+1. Search for 'apex'.
+1. Change the value of the "salesforcedx-vscode-apex.java.home" setting. You want this to point the location of your Java Runtime, **not** the Java executable itself. For instance, you would set it to "/Library/Java/JavaVirtualMachines/jdk1.8.0_131.jdk/Contents/Home" and **not** "/Library/Java/JavaVirtualMachines/jdk1.8.0_131.jdk/Contents/Home/bin/java"
+
+![Apex Java Setting](images/apex-java-home-setting.png)  
+
 ### Are there any errors from the Apex Language Server?
 
 If the Apex Language Server has activated, you can check its output to see if there are any errors. In the VS Code menu bar, select View > Output, select "Apex Language Server" from the drop-down list, and view the messages.
