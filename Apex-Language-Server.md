@@ -36,7 +36,7 @@ If you've checked all of the above and nothing is working, check for errors in V
 
 ### How do I configure the version Java that is used for the Apex Language Server?
 
-By default, VS Code will attempt to locate your local installation of Java. However, if VS Code cannot locate your Java installation , or if you want to use a different installation, you can change the `salesforcedx-vscode-apex.java.home` setting.
+By default, VS Code will attempt to locate your local installation of Java. It looks for a `JAVA_HOME` or `JDK_HOME` environment variable on your current machine. However, if VS Code cannot locate your Java installation , or if you want to use a different installation, you can change the `salesforcedx-vscode-apex.java.home` setting.
 
 1. Select Code > Preferences > Settings (if you are on a Mac) or File > Preferences > Settings if you are on Linux or Windows.
 1. Search for 'apex'.
