@@ -34,13 +34,13 @@ If the Apex Language Server did not activate, ensure that you've:
 
 If you've checked all of the above and nothing is working, check for errors in VS Code itself. In the VS Code menu bar, select Help > Toggle Developer Tools, click Console, and search for relevant messages.
 
-### How do I configure the version Java that is used for the Apex Language Server?
+### How do I configure the version of Java that the Apex Language Server uses?
 
-By default, VS Code will attempt to locate your local installation of Java. It looks for a `JAVA_HOME` or `JDK_HOME` environment variable on your current machine. However, if VS Code cannot locate your Java installation , or if you want to use a different installation, you can change the `salesforcedx-vscode-apex.java.home` setting.
+By default, VS Code attempts to locate your local Java installation by looking for a `JAVA_HOME` or `JDK_HOME` environment variable on your computer. If VS Code cannot find your Java installation, or if you want it to use a different installation, change the `salesforcedx-vscode-apex.java.home` setting.
 
-1. Select Code > Preferences > Settings (if you are on a Mac) or File > Preferences > Settings if you are on Linux or Windows.
-1. Search for 'apex'.
-1. Change the value of the "salesforcedx-vscode-apex.java.home" setting. You want this to point the location of your Java Runtime, **not** the Java executable itself. For instance, you would set it to "/Library/Java/JavaVirtualMachines/jdk1.8.0_131.jdk/Contents/Home" and **not** "/Library/Java/JavaVirtualMachines/jdk1.8.0_131.jdk/Contents/Home/bin/java"
+1. Select Code > Preferences > Settings (macOS) or File > Preferences > Settings (Windows or Linux).
+1. Search for `apex`.
+1. Change the `salesforcedx-vscode-apex.java.home` setting to the full pathname of your Java Runtime. Do  **not** set it to the Java executable itself.  For example, on macOS, set it to `/Library/Java/JavaVirtualMachines/jdk1.8.0_131.jdk/Contents/Home` and **not** `/Library/Java/JavaVirtualMachines/jdk1.8.0_131.jdk/Contents/Home/bin/java.`
 
 ![Apex Java Setting](images/apex-java-home-setting.png)  
 
