@@ -24,7 +24,7 @@ In the VS Code menu bar, select View > Extensions. If the extension is installed
 
 ### Is the Apex Language Server active?
 
-In the VS Code menu bar, select View > Output and select "Apex Language Server" from the drop-down list on the right. If you don't see an entry for the "Apex Language Server" in the drop-down list, it did not activate. 
+In the VS Code menu bar, select View > Output and select "Apex Language Server" from the drop-down list on the right. If you don't see an "Apex Language Server" entry, it did not activate. 
 
 If the Apex Language Server did not activate, ensure that you've:
 
