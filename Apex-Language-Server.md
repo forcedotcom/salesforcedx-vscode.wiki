@@ -42,7 +42,7 @@ If the Apex Language Server has activated, you can check its output to see if th
 
 ### How can I try clearing the cache?
 
-Try clearing the <your-project>/.sfdx/tools/apex.db file and restarting VS Code.
+Try clearing the `PROJECT_DIR/.sfdx/tools/apex.db` file and restarting VS Code.
 
 # For Developers
 
