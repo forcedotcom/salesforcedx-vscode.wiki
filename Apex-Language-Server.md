@@ -6,7 +6,7 @@ The Apex Language Server is an implementation of the Language Server Protocol 3.
 
 For more information, please take a look at this Dreamforce '17 presentation on "Building Powerful Tooling Universally Through Language Servers".
 
-[[![Dreamforce '17 Presentation](images/apex-language-server-presentation-dreamforce-17.png)](https://www.salesforce.com/video/1765282/)
+[![Dreamforce '17 Presentation](images/apex-language-server-presentation-dreamforce-17.png)](https://www.salesforce.com/video/1765282/)
 
 # For Consumers
 
