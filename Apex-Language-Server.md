@@ -4,6 +4,10 @@ The Apex Language Server is an IDE-agnostic way for tools to access code-editing
 
 The Apex Language Server is an implementation of the Language Server Protocol 3.0 [specification](https://github.com/Microsoft/language-server-protocol/blob/master/protocol.md). The Language Server Protocol allows a tool (in this case, VS Code) to communicate with a language smartness provider (the server). We built the Apex Language Server using this common specification to enable our tooling partners to improve the smartness of their tools.
 
+For more information, please take a look at this Dreamforce '17 presentation on "Building Powerful Tooling Universally Through Language Servers".
+
+[[![Dreamforce '17 Presentation](images/apex-language-server-presentation-dreamforce-17.png)](https://www.salesforce.com/video/1765282/)
+
 # For Consumers
 
 ## Installation
