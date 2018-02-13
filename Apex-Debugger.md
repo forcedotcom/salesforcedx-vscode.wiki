@@ -19,6 +19,8 @@ See the [README](https://github.com/forcedotcom/salesforcedx-vscode/tree/develop
 
 In the VS Code menu bar, select **View** > **Extensions**. If the extension is installed, the list on the left includes "Apex Debugger for Visual Studio Code."
 
+There is an unofficial debugger extension that will conflict with ours: https://marketplace.visualstudio.com/items?itemName=chuckjonas.apex-debug. Please disable that extension while using ours.
+
 ### What is required on my computer and in my Dev Hub org?
 
 Make sure that you have all the [prerequisites](https://github.com/forcedotcom/salesforcedx-vscode/tree/develop/packages/salesforcedx-vscode-apex-debugger#prerequisites).
