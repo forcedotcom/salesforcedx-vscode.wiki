@@ -14,4 +14,4 @@ From File > Preferences > Settings (macOS: Code > Preferences > Settings), add t
 
 > IMPORTANT: This option requires a restart of VS Code to take effect.
 
-> NOTE: We also respect the global telemetry `telemetry.enableTelemetry`. For more information see [Microsoft's documentation](https://code.visualstudio.com/docs/supporting/faq#_how-to-disable-telemetry-reporting).
+> NOTE: We also respect the global telemetry setting `telemetry.enableTelemetry`, if that is set to `false` Salesforce telemetry will also be disabled. For more information see [Microsoft's documentation](https://code.visualstudio.com/docs/supporting/faq#_how-to-disable-telemetry-reporting).
