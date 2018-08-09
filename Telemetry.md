@@ -1,4 +1,4 @@
-## Why datat is collected?
+## Why data is collected?
 Salesforce collects usage data and metrics to help us improve the Saleforce Extensions for VS Code. 
 
 ## What data is collected?
