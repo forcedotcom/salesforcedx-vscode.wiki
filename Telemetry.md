@@ -1,9 +1,10 @@
-## What data is collected?
-Salesforce collects anonymous inforomation related to the usage of the exetensions such as which commands were run as well as performance and error data.
-
-## How to disable telemetry reporting
+## Why datat is collected?
 Salesforce collects usage data and metrics to help us improve the Saleforce Extensions for VS Code. 
 
+## What data is collected?
+Salesforce collects anonymous information related to the usage of the extensions such as which commands were run as well as performance and error data.
+
+## How to disable telemetry reporting
 If you don't wish to send usage data to Salesforce, you can set the `salesforcedx-vscode-core.telemetry.enabled` setting to `false`.
 
 From File > Preferences > Settings (macOS: Code > Preferences > Settings), add the following option to disable telemetry reporting, this will silence all telemetry events from the VS Code shell.
