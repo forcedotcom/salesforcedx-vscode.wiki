@@ -31,7 +31,7 @@ Set the following setting in your user settings.
 "salesforcedx-vscode-core.change_set_based_tools.enabled": true
 ```
 
-## Gettings Started
+## Getting Started
 
 ```
 sfdx force:project:create --projectname mychangeset --manifest
