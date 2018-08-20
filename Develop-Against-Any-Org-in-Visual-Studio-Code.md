@@ -69,6 +69,9 @@ After you make code changes, you can deploy these changes to your org by running
 
 ![Deploy source to org](images/deploy-source-to-org.png)
 
+## Source Format
+Note, that the format of the source code is in the new "source" format. This means that you cannot open your existing code from Force.com IDE in VS Code. You either need to convert your code to source format or create a new project and retrieve the code from your org using your existing manifest (`package.xml`) file.
+
 ## Bugs and Feedback
 
 To report issues with these features or for anything else related to the Salesforce Extensions for VS Code, open a [bug on GitHub](https://github.com/forcedotcom/salesforcedx-vscode/issues/new?template=Bug_report.md). If you would like to suggest a feature, create a [feature request on Github](https://github.com/forcedotcom/salesforcedx-vscode/issues/new?template=Feature_request.md).
