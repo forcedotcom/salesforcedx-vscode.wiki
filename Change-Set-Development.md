@@ -22,7 +22,7 @@ Next you need to enable the feature in VS Code.
 
 To open your user and workspace settings, use the following VS Code menu command:
 
-On Windows/Linux - **File > Preferences > Settings**
+On Windows/Linux - **File > Preferences > Settings**  
 On macOS - **Code > Preferences > Settings**
 
 Set the following setting in your user settings.
