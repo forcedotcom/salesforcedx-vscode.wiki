@@ -29,7 +29,15 @@ Set the following setting in your user settings.
 "salesforcedx-vscode-core.change_set_based_tools.enabled": true
 ```
 
+Close and reopen Visual Studio Code.
+
 ## Getting Started
+
+First, Open VS Code and create a project. To create a project with a manifest run the command `SFDX: Create Project with Manifest`.
+
+![Create project](images/create-project-with-manifest.png)
+
+> Alternatively you can use the CLI to create the project.
 
 ```
 sfdx force:project:create --projectname myproject --manifest
