@@ -39,7 +39,7 @@ cd mychangeset
 code .
 ```
 
-For the preview you will need to change a setting to force the commands to work against API Version 43. Inside of VS Code run the following in the integrated terminal.
+For the preview you will need to change a setting to force the commands to work against API version 43. Inside of VS Code run the following in the integrated terminal.
 
 ```
 sfdx force:config:set apiVersion=43.0
@@ -51,11 +51,11 @@ Next, you will need to authorize the org you will be working with using the comm
 
 Your browser will open and you can login to your Sandbox, Developer Edition, trial, etc. Once you have authenticated, you can close the browser and return to VS Code.
 
-The new project you created came with a default manifest file located at `manifest/package.xml`. Right click on this file and select the command `SFDX: Retrieve Source from Org`
+The new project you created came with a default manifest file located at `manifest/package.xml`. Right-click this file and select the command `SFDX: Retrieve Source from Org`
 
 ![Retrieve source from org](images/retrieve-source-from-org.png)
 
-After you make code changess, you can deploy these changes to your org by running the `SFDX: Deploy to Org` command on either:
+After you make code changes, you can deploy these changes to your org by running the `SFDX: Deploy to Org` command on either:
 
 1. A manifest file.
 2. A folder
