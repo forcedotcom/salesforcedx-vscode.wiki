@@ -32,7 +32,7 @@ Set the following setting in your user settings.
 ## Getting Started
 
 ```
-sfdx force:project:create --projectname mychangeset --manifest
+sfdx force:project:create --projectname myproject --manifest
 cd mychangeset
 code .
 ```
