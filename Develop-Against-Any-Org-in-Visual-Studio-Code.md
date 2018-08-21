@@ -1,6 +1,9 @@
 The latest release of the Salesforce Extensions for VS Code and the Salesforce CLI added a preview of basic support for developing against non-scratch orgs. This means you can now use VS Code with your `package.xml` file against Scratch Orgs, Developer Edition Orgs, etc. This release is limited in functionality as it is a preview and we suggest you only use it to evaluate features and provide us with [feedback](#bugs-and-feedback) - it is not recommended to use in your day to day work yet.
 
+![Demo](images/retrievedeploy.png)
+
 ### Table of Contents
+
 1. [Preview Setup](#preview-setup)
 1. [Getting Started](#getting-started)
 1. [Source Format](#source-format)
@@ -76,6 +79,7 @@ After you make code changes, you can deploy these changes to your org by running
 ![Deploy source to org](images/deploy-source-to-org.png)
 
 ## Source Format
+
 Note, that the format of the source code is in the new "source" format. This means that you cannot open your existing code from Force.com IDE in VS Code. You either need to convert your code to source format or create a new project and retrieve the code from your org using your existing manifest (`package.xml`) file.
 
 For information on converting to source format and maintaining git history see [this blog post](https://ntotten.com/2018/05/11/convert-metadata-to-source-format-while-maintain-git-history/).
