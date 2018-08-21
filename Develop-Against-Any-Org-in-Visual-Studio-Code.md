@@ -1,6 +1,6 @@
 The latest release of the Salesforce Extensions for VS Code and the Salesforce CLI added a preview of basic support for developing against non-scratch orgs. This means you can now use VS Code with your `package.xml` file against Scratch Orgs, Developer Edition Orgs, etc. This release is limited in functionality as it is a preview and we suggest you only use it to evaluate features and provide us with [feedback](#bugs-and-feedback) - it is not recommended to use in your day to day work yet.
 
-![Demo](images/retrievedeploy.gif)
+![Demo](images/changeset-demo.gif)
 
 ### Table of Contents
 
