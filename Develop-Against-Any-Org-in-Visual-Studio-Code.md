@@ -60,7 +60,11 @@ For the preview you will need to change a setting to force the commands to work 
 sfdx force:config:set apiVersion=43.0
 ```
 
-Next, you will need to authorize the org you will be working with using the command `SFDX: Authorize an Org`.
+Next, you will need to authorize the org you will be working with.
+
+If you want to connect to a sandbox org, edit your `sfdx-project.json` file to set `sfdcLoginUrl` to `test.salesforce.com` before you authorize the org.
+
+To start the login process, run the command `SFDX: Authorize an Org`.
 
 ![Authorize an Org](images/authorize-org-command.png)
 
