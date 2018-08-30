@@ -62,7 +62,7 @@ sfdx force:config:set apiVersion=43.0
 
 Next, you will need to authorize the org you will be working with.
 
-If you want to connect to a sandbox org, edit your `sfdx-project.json` file to set `sfdcLoginUrl` to `test.salesforce.com` before you authorize the org.
+If you want to connect to a sandbox org, edit your `sfdx-project.json` file to set `sfdcLoginUrl` to `https://test.salesforce.com` before you authorize the org.
 
 To start the login process, run the command `SFDX: Authorize an Org`.
 
