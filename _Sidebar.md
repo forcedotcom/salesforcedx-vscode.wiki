@@ -1,5 +1,5 @@
 **Project Management**
-* Roadmap(wiki/Roadmap)
+* [Roadmap](wiki/Roadmap)
 
 **Contributing**
 * [How to Contribute](https://github.com/forcedotcom/salesforcedx-vscode/blob/develop/CONTRIBUTING.md)
