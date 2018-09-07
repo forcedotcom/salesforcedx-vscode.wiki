@@ -45,7 +45,7 @@ Legend of annotations:
 
 - [ ] [Org Picker UI](https://github.com/forcedotcom/salesforcedx-vscode/issues/623) (218)
 - [ ] [Delete & Clean Scratch Orgs](https://github.com/forcedotcom/salesforcedx-vscode/issues/624) (218)
-- [ ] Replay Debugger Usability Improvements
+- [ ] [Replay Debugger: Debug Tests](https://github.com/forcedotcom/salesforcedx-vscode/issues/625) (218)
 
 ### Documentation
 - [ ] Migrating from Force.com IDE to VS Code
