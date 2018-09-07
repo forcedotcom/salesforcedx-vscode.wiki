@@ -44,6 +44,7 @@ Legend of annotations:
 ### Productivity
 
 - [ ] [Org Picker UI](https://github.com/forcedotcom/salesforcedx-vscode/issues/623) (218)
+- [ ] [Delete & Clean Scratch Orgs](https://github.com/forcedotcom/salesforcedx-vscode/issues/624) (218)
 - [ ] Replay Debugger Usability Improvements
 
 ### Documentation
