@@ -53,7 +53,7 @@ Legend of annotations:
 - [ ] SOQL Language Features & Tools
   - [ ] [SOQL Grammar & Language Server](https://github.com/forcedotcom/salesforcedx-vscode/issues/626) (Winter '19)
   - [ ] [SOQL Query Results View](https://github.com/forcedotcom/salesforcedx-vscode/issues/627)
-- [ ] :muscle: [Deploy Code on File Save](https://github.com/forcedotcom/salesforcedx-vscode/issues/577)
+- [ ] [Deploy Code on File Save](https://github.com/forcedotcom/salesforcedx-vscode/issues/577) (Spring '19)
 
 ### Code
 - [ ] Apex Code Refactoring
