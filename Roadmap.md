@@ -30,7 +30,7 @@ Legend of annotations:
 | ---------- | ---------------- |
 | open box   | work not started - scheduled |
 | check mark | work completed   |
-| :runner:   | on-going work    |
+| :rocket:   | on-going work    |
 | :muscle:   | stretch goal - unclear timeline    |
 
 ## Features
@@ -39,7 +39,7 @@ Legend of annotations:
 
 - [ ] :runner: [Develop Against any Org](wiki/Develop-Against-Any-Org-in-Visual-Studio-Code)
   - [x] Preview Release
-  - [ ] :runner: General Availibility (216)
+  - [ ] :rocket: General Availibility (216)
 - [ ] :runner: Metrics & Reporting of Feature Usage
   - [x] Basic Analytics
   - [ ] Extention Feature Usage
@@ -62,7 +62,7 @@ Legend of annotations:
 ### Debug
 - [ ] :runner: Replay Debugger
   - [x] Preview Release
-  - [ ] :runner: General Availibility (216)
+  - [ ] :rocket: General Availibility (216)
 
 ### Documentation
 - [ ] Migrating from Force.com IDE to VS Code
