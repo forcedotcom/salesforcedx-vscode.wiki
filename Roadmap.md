@@ -62,7 +62,7 @@ Legend of annotations:
 - [ ] :muscle: [Apex Code Completion Improvements](https://github.com/forcedotcom/salesforcedx-vscode/issues/575)
 
 ### Debug
-- [ ] :runner: Replay Debugger
+- [ ] :rocket: Replay Debugger
   - [x] Preview Release
   - [ ] :rocket: General Availibility (Winter '19)
 
