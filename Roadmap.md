@@ -61,7 +61,7 @@ Legend of annotations:
   - [ ] Extract Variable/Constant
   - [ ] Extract Method
   - [ ] Declare Missing Methods
-- [ ] :muscle: Improved Aura Language Support
+- [ ] Improved Aura Language Support
 - [ ] :muscle: [Apex Code Formatting](https://github.com/forcedotcom/salesforcedx-vscode/issues/95)
 - [ ] :muscle: [Apex Code Completion Improvements](https://github.com/forcedotcom/salesforcedx-vscode/issues/575)
 
