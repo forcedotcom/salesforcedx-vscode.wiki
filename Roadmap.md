@@ -50,7 +50,6 @@ Legend of annotations:
 
 - [ ] [Org Picker UI](https://github.com/forcedotcom/salesforcedx-vscode/issues/623) (Spring '19)
 - [ ] [Delete & Clean Scratch Orgs](https://github.com/forcedotcom/salesforcedx-vscode/issues/624) (Spring '19)
-- [ ] [Replay Debugger: Debug Tests](https://github.com/forcedotcom/salesforcedx-vscode/issues/625) (Spring '19)
 - [ ] SOQL Language Features & Tools
   - [ ] [SOQL Grammar & Language Server](https://github.com/forcedotcom/salesforcedx-vscode/issues/626)
   - [ ] [SOQL Query Results View](https://github.com/forcedotcom/salesforcedx-vscode/issues/627)
@@ -65,10 +64,12 @@ Legend of annotations:
 - [ ] :muscle: [Apex Code Formatting](https://github.com/forcedotcom/salesforcedx-vscode/issues/95)
 - [ ] :muscle: [Apex Code Completion Improvements](https://github.com/forcedotcom/salesforcedx-vscode/issues/575)
 
-### Debug
+### Test & Debug
+- [x] [Test Explorer UI](https://github.com/forcedotcom/salesforcedx-vscode/blob/master/packages/salesforcedx-vscode-core/README.md#explore-your-apex-tests)
 - [ ] :rocket: Replay Debugger
   - [x] Preview Release
   - [ ] :rocket: General Availibility (Winter '19)
+- [ ] [Replay Debugger: Debug Tests](https://github.com/forcedotcom/salesforcedx-vscode/issues/625) (Spring '19)
 
 ### Documentation
 - [ ] Migrating from Force.com IDE to VS Code
