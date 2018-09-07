@@ -16,13 +16,13 @@ At Salesforce, our planning revolves around the three release per year cycle of 
 
 ## Release Schedule
 
-In the roadmap below some of the features will be marked with the release number to indicate the approximate timeframe they will be delivered.
+In the roadmap below some of the features will be marked with the release to indicate the approximate timeframe they will be delivered.
 
-| Release Name | Release Number | Release Date |
+| Release Name | API Version    | Release Date |
 | ------------ | -------------- | ------------ |
-| Winter '19   | 216            | 2019-10-12   |
-| Spring '19   | 218            | 2019-02-08   |
-| Summer '19   | 220            | 2019-06-14   |
+| Winter '19   | 44.0 <!--216-->| 2019-10-12   |
+| Spring '19   | 44.0 <!--218-->| 2019-02-08   |
+| Summer '19   | 44.0 <!--220-->| 2019-06-14   |
 
 Legend of annotations:
 
@@ -39,16 +39,16 @@ Legend of annotations:
 
 - [ ] :runner: [Develop Against any Org](wiki/Develop-Against-Any-Org-in-Visual-Studio-Code)
   - [x] Preview Release
-  - [ ] :rocket: General Availibility (216)
-- [ ] :runner: Metrics & Reporting of Feature Usage
+  - [ ] :rocket: General Availibility (Winter '19)
+- [ ] :rocket: Metrics & Reporting of Feature Usage
   - [x] Basic Analytics
-  - [ ] Extention Feature Usage
+  - [ ] :rocket: Extention Feature Usage (Winter '19)
 
 ### Productivity
 
-- [ ] [Org Picker UI](https://github.com/forcedotcom/salesforcedx-vscode/issues/623) (218)
-- [ ] [Delete & Clean Scratch Orgs](https://github.com/forcedotcom/salesforcedx-vscode/issues/624) (218)
-- [ ] [Replay Debugger: Debug Tests](https://github.com/forcedotcom/salesforcedx-vscode/issues/625) (218)
+- [ ] [Org Picker UI](https://github.com/forcedotcom/salesforcedx-vscode/issues/623) (Spring '19)
+- [ ] [Delete & Clean Scratch Orgs](https://github.com/forcedotcom/salesforcedx-vscode/issues/624) (Spring '19)
+- [ ] [Replay Debugger: Debug Tests](https://github.com/forcedotcom/salesforcedx-vscode/issues/625) (Spring '19)
 
 ### Code
 - [ ] Apex Code Refactoring
@@ -62,7 +62,7 @@ Legend of annotations:
 ### Debug
 - [ ] :runner: Replay Debugger
   - [x] Preview Release
-  - [ ] :rocket: General Availibility (216)
+  - [ ] :rocket: General Availibility (Winter '19)
 
 ### Documentation
 - [ ] Migrating from Force.com IDE to VS Code
