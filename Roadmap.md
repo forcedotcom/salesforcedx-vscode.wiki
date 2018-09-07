@@ -28,7 +28,7 @@ Legend of annotations:
 
 | Mark       | Description      |
 | ---------- | ---------------- |
-| open box   | work not started |
+| open box   | work not started - scheduled |
 | check mark | work completed   |
 | :runner:   | on-going work    |
 | :muscle:   | stretch goal - unclear timeline    |
