@@ -45,6 +45,7 @@ Legend of annotations:
   - [x] Basic Analytics
   - [ ] :rocket: Extention Feature Usage (Winter '19)
 - [ ] :rocket: :octocat: [Include force:source:deploy errors in problem view](https://github.com/forcedotcom/salesforcedx-vscode/issues/588)
+- [ ] [Support Versions of Java >8](https://github.com/forcedotcom/salesforcedx-vscode/issues/398) (Spring '19)
 
 ### Productivity
 
