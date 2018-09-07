@@ -1,6 +1,6 @@
 # Salesforce Extensions for VS Code Roadmap
 
-Our aim with the Salesforce Extensions for Visual Studio Code is to quickly respond to feedback and release new features often. We want to be as transparent as possible with our priorities and our roadmap.
+Our aim with the Salesforce Extensions for Visual Studio Code is to quickly respond to feedback and release new features often. We want to be as transparent as possible with our priorities and our roadmap. This document will constantly evolve to reflect a best effort one year roadmap.
 
 > NOTICE: The information presented here is subject to change. [Forward Looking Statement](https://investor.salesforce.com/about-us/investor/forward-looking-statements/)
 
@@ -12,7 +12,7 @@ Our aim with the Salesforce Extensions for Visual Studio Code is to quickly resp
 
 ## How We Do Planning
 
-At Salesforce, our planning revolves around the three release per year cycle of the core Salesforce service. As such this is how we do planning for the Salesforce Extensions for Visual Studio Code. However, as we release every week we do maintain flexibility as we want to be agile and leave room to respond to opportunities or customer feedback quickly. So this page will describe our release planning in terms of our three yearly releases, but the exact delivery dates of each individual feature would be in one of the weekly releases in that time period. The exception to this is for features in VS Code that depend on changes in the Salesforce Org - i.e. they depend on a specific API version. When this is the case we will typically release the feature behind a flag for use against preview orgs, but wait to make the feature availible by default until the date at which the API version is publically availible in all orgs.
+At Salesforce, our planning revolves around the three release per year cycle of the core Salesforce service. As such this is how we do planning for the Salesforce Extensions for Visual Studio Code. However, as we release every week we do maintain flexibility as we want to be agile and leave room to respond to opportunities or customer feedback quickly. So this page will describe our release planning in terms of our three yearly releases, but the exact delivery dates of each individual feature would be in one of the weekly releases in that time period. The exception to this is for features in VS Code that depend on changes in the Salesforce Org - i.e. they depend on a specific API version. When this is the case we will typically release the feature behind a flag for use against preview orgs, but wait to make the feature available by default until the date at which the API version is publically available in all orgs.
 
 ## Release Schedule
 
@@ -44,8 +44,13 @@ Legend of annotations:
 ### Productivity
 
 - [ ] [Org Picker UI](https://github.com/forcedotcom/salesforcedx-vscode/issues/623) (218)
+- [ ] Replay Debugger Usability Improvements
 
-## Premier Salesforce Developer Experience\*
+### Documentation
+- [ ] Migrating from Force.com IDE to VS Code
+- [ ] Migrating from Mavens Mate to VS Code
+
+## Premier Salesforce Developer Experience
 
 - [ ] :runner: [Develop Against any Org](wiki/Develop-Against-Any-Org-in-Visual-Studio-Code)
   - [x] Preview Release
@@ -58,7 +63,11 @@ Legend of annotations:
 
 ### Languages
 
-- Apex Code Refactoring
-  -
+- [ ] Apex Code Refactoring
+  - [ ] Rename symbol
+  - [ ] Extract Variable/Constant
+  - [ ] Extract Method
+  - [ ] Declare Missing Methods
+- [ ] [Apex Code Formatting](https://github.com/forcedotcom/salesforcedx-vscode/issues/95)
 
 ## Ecosystem
