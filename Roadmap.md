@@ -52,15 +52,15 @@ Legend of annotations:
 - [ ] Migrating from Mavens Mate to VS Code
 
 ## Premier Salesforce Developer Experience
+The previous year of the Salesforce Extensions for VS Code were about building the core functionality. The next year will be about being in significant value-add features.
 
+### Fundamentals
 - [ ] :runner: [Develop Against any Org](wiki/Develop-Against-Any-Org-in-Visual-Studio-Code)
   - [x] Preview Release
   - [ ] General Availibility (216)
 - [ ] :runner: Replay Debugger
   - [x] Preview Release
   - [ ] General Availibility (216)
-
-### Fundamentals
 
 ### Languages
 
@@ -69,6 +69,7 @@ Legend of annotations:
   - [ ] Extract Variable/Constant
   - [ ] Extract Method
   - [ ] Declare Missing Methods
+- [ ] :muscle: Improved Aura Language Support
 - [ ] :muscle: [Apex Code Formatting](https://github.com/forcedotcom/salesforcedx-vscode/issues/95)
 
 ## Ecosystem
