@@ -51,7 +51,7 @@ Legend of annotations:
 - [ ] [Org Picker UI](https://github.com/forcedotcom/salesforcedx-vscode/issues/623) (Spring '19)
 - [ ] [Delete & Clean Scratch Orgs](https://github.com/forcedotcom/salesforcedx-vscode/issues/624) (Spring '19)
 - [ ] SOQL Language Features & Tools
-  - [ ] [SOQL Grammar & Language Server](https://github.com/forcedotcom/salesforcedx-vscode/issues/626) (Winter '19)
+  - [ ] [SOQL Grammar & Language Server](https://github.com/forcedotcom/salesforcedx-vscode/issues/626) (Spring '19)
   - [ ] [SOQL Query Results View](https://github.com/forcedotcom/salesforcedx-vscode/issues/627)
 - [ ] [Deploy Code on File Save](https://github.com/forcedotcom/salesforcedx-vscode/issues/577) (Spring '19)
 
