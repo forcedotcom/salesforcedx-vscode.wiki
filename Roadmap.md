@@ -31,7 +31,7 @@ Legend of annotations:
 | bullet     | work not started |
 | check mark | work completed   |
 | :runner:   | on-going work    |
-| :muscle:   | stretch goal     |
+| :muscle:   | stretch goal - unclear timeline    |
 
 ## Developer Happiness
 
@@ -69,6 +69,6 @@ Legend of annotations:
   - [ ] Extract Variable/Constant
   - [ ] Extract Method
   - [ ] Declare Missing Methods
-- [ ] [Apex Code Formatting](https://github.com/forcedotcom/salesforcedx-vscode/issues/95)
+- [ ] :muscle: [Apex Code Formatting](https://github.com/forcedotcom/salesforcedx-vscode/issues/95)
 
 ## Ecosystem
