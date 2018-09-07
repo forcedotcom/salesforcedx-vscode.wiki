@@ -71,7 +71,7 @@ Legend of annotations:
   - [x] Preview Release
   - [ ] :rocket: General Availibility (Winter '19)
 - [ ] [Replay Debugger: Debug Tests](https://github.com/forcedotcom/salesforcedx-vscode/issues/625) (Spring '19)
-- [ ] [Code Coverage Report & UI](https://github.com/forcedotcom/salesforcedx-vscode/issues/629)
+- [ ] [Code Coverage Report & UI](https://github.com/forcedotcom/salesforcedx-vscode/issues/629) (Spring '19)
 
 ### Documentation
 - [ ] Migrating from Force.com IDE to VS Code
