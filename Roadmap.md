@@ -52,10 +52,11 @@ Legend of annotations:
 - [ ] [Delete & Clean Scratch Orgs](https://github.com/forcedotcom/salesforcedx-vscode/issues/624) (Spring '19)
 - [ ] SOQL Language Features & Tools
   - [ ] [SOQL Grammar & Language Server](https://github.com/forcedotcom/salesforcedx-vscode/issues/626) (Spring '19)
-  - [ ] [SOQL Query Results View](https://github.com/forcedotcom/salesforcedx-vscode/issues/627)
+  - [ ] [SOQL Query Results View](https://github.com/forcedotcom/salesforcedx-vscode/issues/627) 
 - [ ] [Deploy Code on File Save](https://github.com/forcedotcom/salesforcedx-vscode/issues/577) (Spring '19)
 
 ### Code
+- [ ] [Apex Code Folding Regions](https://github.com/forcedotcom/salesforcedx-vscode/issues/508) (Winter '19)
 - [ ] Apex Code Refactoring
   - [ ] Rename symbol
   - [ ] Extract Variable/Constant
