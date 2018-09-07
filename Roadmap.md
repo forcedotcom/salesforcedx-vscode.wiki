@@ -32,6 +32,7 @@ Legend of annotations:
 | check mark | work completed   |
 | :rocket:   | on-going work    |
 | :muscle:   | stretch goal - unclear timeline    |
+| :octocat:  | community contributed |
 
 ## Features
 
@@ -43,7 +44,7 @@ Legend of annotations:
 - [ ] :rocket: Metrics & Reporting of Feature Usage
   - [x] Basic Analytics
   - [ ] :rocket: Extention Feature Usage (Winter '19)
-- [ ] :rocket: [Include force:source:deploy errors in problem view](https://github.com/forcedotcom/salesforcedx-vscode/issues/588)
+- [ ] :rocket: :octocat: [Include force:source:deploy errors in problem view](https://github.com/forcedotcom/salesforcedx-vscode/issues/588)
 
 ### Productivity
 
