@@ -28,15 +28,18 @@ Legend of annotations:
 
 | Mark       | Description      |
 | ---------- | ---------------- |
-| bullet     | work not started |
+| open box   | work not started |
 | check mark | work completed   |
 | :runner:   | on-going work    |
 | :muscle:   | stretch goal - unclear timeline    |
 
-## Developer Happiness
+## Features
 
 ### Fundamentals
 
+- [ ] :runner: [Develop Against any Org](wiki/Develop-Against-Any-Org-in-Visual-Studio-Code)
+  - [x] Preview Release
+  - [ ] :runner: General Availibility (216)
 - [ ] :runner: Metrics & Reporting of Feature Usage
   - [x] Basic Analytics
   - [ ] Extention Feature Usage
@@ -47,23 +50,7 @@ Legend of annotations:
 - [ ] [Delete & Clean Scratch Orgs](https://github.com/forcedotcom/salesforcedx-vscode/issues/624) (218)
 - [ ] [Replay Debugger: Debug Tests](https://github.com/forcedotcom/salesforcedx-vscode/issues/625) (218)
 
-### Documentation
-- [ ] Migrating from Force.com IDE to VS Code
-- [ ] Migrating from Mavens Mate to VS Code
-
-## Premier Salesforce Developer Experience
-The previous year of the Salesforce Extensions for VS Code were about building the core functionality. The next year will be about being in significant value-add features.
-
-### Fundamentals
-- [ ] :runner: [Develop Against any Org](wiki/Develop-Against-Any-Org-in-Visual-Studio-Code)
-  - [x] Preview Release
-  - [ ] General Availibility (216)
-- [ ] :runner: Replay Debugger
-  - [x] Preview Release
-  - [ ] General Availibility (216)
-
-### Languages
-
+### Code
 - [ ] Apex Code Refactoring
   - [ ] Rename symbol
   - [ ] Extract Variable/Constant
@@ -72,4 +59,11 @@ The previous year of the Salesforce Extensions for VS Code were about building t
 - [ ] :muscle: Improved Aura Language Support
 - [ ] :muscle: [Apex Code Formatting](https://github.com/forcedotcom/salesforcedx-vscode/issues/95)
 
-## Ecosystem
+### Debug
+- [ ] :runner: Replay Debugger
+  - [x] Preview Release
+  - [ ] :runner: General Availibility (216)
+
+### Documentation
+- [ ] Migrating from Force.com IDE to VS Code
+- [ ] Migrating from Mavens Mate to VS Code
