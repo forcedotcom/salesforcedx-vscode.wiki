@@ -66,7 +66,7 @@ Legend of annotations:
 
 ### Test & Debug
 - [x] [Test Explorer UI](https://github.com/forcedotcom/salesforcedx-vscode/blob/master/packages/salesforcedx-vscode-core/README.md#explore-your-apex-tests)
-- [ ] :rocket: Replay Debugger
+- [ ] :rocket: [Replay Debugger](https://github.com/forcedotcom/salesforcedx-vscode/blob/master/packages/salesforcedx-vscode-apex-replay-debugger/README.md#apex-replay-debugger-for-visual-studio-code-beta)
   - [x] Preview Release
   - [ ] :rocket: General Availibility (Winter '19)
 - [ ] [Replay Debugger: Debug Tests](https://github.com/forcedotcom/salesforcedx-vscode/issues/625) (Spring '19)
