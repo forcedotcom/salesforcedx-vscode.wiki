@@ -37,12 +37,13 @@ Legend of annotations:
 
 ### Fundamentals
 
-- [ ] :runner: [Develop Against any Org](wiki/Develop-Against-Any-Org-in-Visual-Studio-Code)
+- [ ] :rocket: [Develop Against any Org](wiki/Develop-Against-Any-Org-in-Visual-Studio-Code)
   - [x] Preview Release
   - [ ] :rocket: General Availibility (Winter '19)
 - [ ] :rocket: Metrics & Reporting of Feature Usage
   - [x] Basic Analytics
   - [ ] :rocket: Extention Feature Usage (Winter '19)
+- [ ] :rocket: [Include force:source:deploy errors in problem view](https://github.com/forcedotcom/salesforcedx-vscode/issues/588)
 
 ### Productivity
 
@@ -58,6 +59,7 @@ Legend of annotations:
   - [ ] Declare Missing Methods
 - [ ] :muscle: Improved Aura Language Support
 - [ ] :muscle: [Apex Code Formatting](https://github.com/forcedotcom/salesforcedx-vscode/issues/95)
+- [ ] :muscle: [Apex Code Completion Improvements](https://github.com/forcedotcom/salesforcedx-vscode/issues/575)
 
 ### Debug
 - [ ] :runner: Replay Debugger
