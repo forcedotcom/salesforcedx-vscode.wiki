@@ -1,12 +1,12 @@
 **Project Management**
-* [Roadmap](wiki/Roadmap)
-* [Release Notes](wiki/Release-Notes)
+* [Roadmap](https://github.com/forcedotcom/salesforcedx-vscode/wiki/Roadmap)
+* [Release Notes](https://github.com/forcedotcom/salesforcedx-vscode/wiki/Release-Notes)
 
 **Documentation**
-* [Develop with any Org](wiki/Develop-Against-Any-Org-in-Visual-Studio-Code)
-* [Telemetry](wiki/Telemetry)
-* [Tips & Tricks](wiki/Tips-and-Tricks)
-* [Troubleshooting](wiki/Troubleshooting)
+* [Develop with any Org](https://github.com/forcedotcom/salesforcedx-vscode/wiki/Develop-Against-Any-Org-in-Visual-Studio-Code)
+* [Telemetry](https://github.com/forcedotcom/salesforcedx-vscode/wiki/Telemetry)
+* [Tips & Tricks](https://github.com/forcedotcom/salesforcedx-vscode/wiki/Tips-and-Tricks)
+* [Troubleshooting](https://github.com/forcedotcom/salesforcedx-vscode/wiki/Troubleshooting)
 
 **Contributing**
 * [How to Contribute](https://github.com/forcedotcom/salesforcedx-vscode/blob/develop/CONTRIBUTING.md)
