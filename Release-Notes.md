@@ -15,7 +15,7 @@ For information about enhancements made in weekly releases, see the Salesforce E
 *   **[Debug Subscriber Sandboxes in VS Code](https://releasenotes.docs.salesforce.com/en-us/summer18/release-notes/rn_sfdx_vscode_isv_debugger.htm)**  
     The ISV Customer Debugger covers a gap in what you can do with the Apex Debugger. As an ISV, you can debug your own code. As a subscriber, you can debug your own code. However, because of the protections against seeing managed code, subscribers can’t debug ISV code in their orgs. With the ISV Customer Debugger, an ISV can work with a subscriber to debug issues specific to the subscriber’s org.
 
-## Sprint '18
+## Spring '18
 
 We now offer code completion for the sObjects in your scratch orgs. We also fine-tuned the Go To Definition feature so that it works from more locations in your source code.
 
