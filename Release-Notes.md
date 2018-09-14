@@ -1,6 +1,6 @@
 For information about enhancements made in weekly releases, see the Salesforce Extensions for VS Code [change log](https://marketplace.visualstudio.com/items/salesforce.salesforcedx-vscode/changelog "HTML (New Window)").
 
-# Winter '19
+## Winter '19
 *   **[Develop Against Any Org in Visual Studio Code (Beta)](https://releasenotes.docs.salesforce.com/en-us/winter19/release-notes/rn_vscode_any_org.htm)**  
     Connect to any org to retrieve and deploy source from Visual Studio Code. Previously, you could use Salesforce Extensions for VS Code only with scratch orgs. Salesforce Extensions for VS Code is the flagship development environment for customizing Salesforce with code. The ability to connect to and develop against any org enables you to start using Visual Studio Code, even if you don’t work exclusively with scratch orgs.
 *   **[Debug All Your Orgs for Free with Apex Replay Debugger (Generally Available)](https://releasenotes.docs.salesforce.com/en-us/winter19/release-notes/rn_vscode_replay_debugger.htm)**  
@@ -8,14 +8,14 @@ For information about enhancements made in weekly releases, see the Salesforce E
 *   **[Explore Your Apex Tests in Visual Studio Code](https://releasenotes.docs.salesforce.com/en-us/winter19/release-notes/rn_vscode_apex_tests.htm)**  
     See your test results at a glance, and jump from those results to your test code in Visual Studio Code. When Apex tests fail, you can jump from the test results straight to the line that contains the failed assert statement. When Apex tests succeed and you want to remind yourself what you were testing, you can jump to the method definitions for those tests. You can also see which test methods are in your test classes from the testing sidebar.
 
-# Summer '18
+## Summer '18
 
 *   **[Debug All Your Orgs for Free with Apex Replay Debugger (Beta)](rn_sfdx_vscode_replay_debugger.htm)**  
     Apex Replay Debugger simulates a live debugging session using a debug log, which is a recording of all interactions in a transaction. You no longer need to parse through thousands of log lines manually. Instead, Apex Replay Debugger presents the logged information similarly to an interactive debugger, so you can debug your Apex code.
 *   **[Debug Subscriber Sandboxes in VS Code](https://releasenotes.docs.salesforce.com/en-us/summer18/release-notes/rn_sfdx_vscode_isv_debugger.htm)**  
     The ISV Customer Debugger covers a gap in what you can do with the Apex Debugger. As an ISV, you can debug your own code. As a subscriber, you can debug your own code. However, because of the protections against seeing managed code, subscribers can’t debug ISV code in their orgs. With the ISV Customer Debugger, an ISV can work with a subscriber to debug issues specific to the subscriber’s org.
 
-# Sprint '18
+## Sprint '18
 
 We now offer code completion for the sObjects in your scratch orgs. We also fine-tuned the Go To Definition feature so that it works from more locations in your source code.
 
