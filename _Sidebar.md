@@ -1,5 +1,6 @@
 **Project Management**
 * [Roadmap](wiki/Roadmap)
+* [Release Notes](wiki/Release-Notes)
 
 **Documentation**
 * [Develop with any Org](wiki/Develop-Against-Any-Org-in-Visual-Studio-Code)
