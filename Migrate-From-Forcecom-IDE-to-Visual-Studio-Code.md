@@ -18,7 +18,7 @@ Every Salesforce project in VS Code must include a `sfdx-project.json` file. Thi
 
 ### 2. Source Format
 
-Salesforce projects in VS Code use a new format and directory structure for storing metadata. This is called the [source format](wiki/Source-Format). This format does things like expands objects into multiple directories and files as well as allow you to work directly with static resources. However, this also means you cannot just open your existing project in VS Code and expect it to work. It will need to be converted to the new format.
+Salesforce projects in VS Code use a new format and directory structure for storing metadata. This is called the [source format](Source-Format). This format does things like expands objects into multiple directories and files as well as allow you to work directly with static resources. However, this also means you cannot just open your existing project in VS Code and expect it to work. It will need to be converted to the new format.
 
 ## Determining Which Migration Process to Use
 
