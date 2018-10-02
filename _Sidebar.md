@@ -9,6 +9,7 @@
 * [Tips & Tricks](Tips-and-Tricks)
 * [Troubleshooting](Troubleshooting)
 * [Source Format](Source-Format)
+* [Recommended Extensions](Recommended-Extensions)
 
 **Contributing**
 * [How to Contribute](https://github.com/forcedotcom/salesforcedx-vscode/blob/develop/CONTRIBUTING.md)
