@@ -76,5 +76,5 @@ Legend of annotations:
 - [ ] [Code Coverage Reporting & UI](https://github.com/forcedotcom/salesforcedx-vscode/issues/629) (Spring '19)
 
 ### Documentation
-- [ ] Migrating from Force.com IDE to VS Code
+- [x] Migrating from Force.com IDE to VS Code](wiki/Migrate-From-Forcecom-IDE-to-Visual-Studio-Code)
 - [ ] Migrating from Mavens Mate to VS Code
