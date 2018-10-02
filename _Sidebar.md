@@ -8,6 +8,7 @@
 * [Telemetry](https://github.com/forcedotcom/salesforcedx-vscode/wiki/Telemetry)
 * [Tips & Tricks](https://github.com/forcedotcom/salesforcedx-vscode/wiki/Tips-and-Tricks)
 * [Troubleshooting](https://github.com/forcedotcom/salesforcedx-vscode/wiki/Troubleshooting)
+* [Source Format](Source-Format)
 
 **Contributing**
 * [How to Contribute](https://github.com/forcedotcom/salesforcedx-vscode/blob/develop/CONTRIBUTING.md)
