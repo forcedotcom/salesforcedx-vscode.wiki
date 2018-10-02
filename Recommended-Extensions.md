@@ -1,5 +1,10 @@
 In addition to the extension shipped by Salesforce, the following extensions are useful for Salesforce Developers.
 
+## Apex PMD
+Allows you to run Apex Static Analysis directly in vscode on apex & visualforce files.
+
+https://marketplace.visualstudio.com/items?itemName=chuckjonas.apex-pmd
+
 ## Prettier
 
 Keeping your code consistent and nicely formatted is important in any programming language. Prettier supports formatting for many files used by Salesforce developers such as Javascript and CSS.
@@ -20,7 +25,7 @@ This extension makes working with Github even easier.
 
 https://marketplace.visualstudio.com/items?itemName=GitHub.vscode-pull-request-github
 
-## Git Lense
+## Git Lens
 
 Supercharge the Git capabilities built into Visual Studio Code — Visualize code authorship at a glance via Git blame annotations and code lens, seamlessly navigate and explore Git repositories, gain valuable insights via powerful comparison commands, and so much more
 
