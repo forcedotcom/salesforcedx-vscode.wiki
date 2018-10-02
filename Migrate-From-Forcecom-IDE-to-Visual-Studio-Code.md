@@ -6,7 +6,7 @@ With the latest release of the Salesforce Extensions for Visual Studio Code, you
 1. [Migrate using Package.xml (easy)](#migrate-using-packagexml-easy)
 1. [Migrate by Conversion (advanced)](#migrate-by-conversion-advanced)
 
-> WARNING: The features mentioned in this article are only availible in preview. See [Develop Against Any Org in Visual Studio Code](wiki/develop-against-any-org-in-visual-studio-code) for instructions on how to enable the preview.
+> WARNING: The features mentioned in this article are only available in preview. See [Develop Against Any Org in Visual Studio Code](develop-against-any-org-in-visual-studio-code) for instructions on how to enable the preview.
 
 ## Why You Need to Migrate
 
@@ -14,11 +14,11 @@ Before you begin your migration it is important to understand the difference bet
 
 ### 1. Project File
 
-Every Salesforce project in VS Code must include a `sfdx-project.json` file. This file specifies varios project-level options such as which type of organization you are working against (production, sandbox, etc.) and where your source code is stored on the disk. You can read more about the details of the `sfdx-project.json` file in the [documentation](https://developer.salesforce.com/docs/atlas.en-us.sfdx_dev.meta/sfdx_dev/sfdx_dev_ws_config.htm).
+Every Salesforce project in VS Code must include a `sfdx-project.json` file. This file specifies various project-level options such as which type of organization you are working against (production, sandbox, etc.) and where your source code is stored on the disk. You can read more about the details of the `sfdx-project.json` file in the [documentation](https://developer.salesforce.com/docs/atlas.en-us.sfdx_dev.meta/sfdx_dev/sfdx_dev_ws_config.htm).
 
 ### 2. Source Format
 
-Salesforce projects in VS Code use a new format and directory structure for storing metadata. This is called the [source format](Source-Format). This format does things like expands objects into multiple directories and files as well as allow you to work directly with static resources. However, this also means you cannot just open your existing project in VS Code and expect it to work. It will need to be converted to the new format.
+Salesforce projects in VS Code use a new format and directory structure for storing metadata. This is called the [source format](Source-Format). This format does things like expand objects into multiple directories and files as well as allow you to work directly with static resources. However, this also means you cannot just open your existing project in VS Code and expect it to work. It will need to be converted to the new format.
 
 ## Determining Which Migration Process to Use
 
@@ -32,7 +32,7 @@ The second approach, which allows you to convert existing projects, is more comp
 
 ## Migrate using Package.xml (easy)
 
-If you already have a `package.xml` file in your Force.com IDE project, you can easily move that project to a new VS Code project in just a few steps. Before you begin, ensure you have your machine configured correctly for [Salesforce Development with VS Code](wiki/Computer-Setup)
+If you already have a `package.xml` file in your Force.com IDE project, you can easily move that project to a new VS Code project in just a few steps. Before you begin, ensure you have your machine configured correctly for [Salesforce Development with VS Code](Computer-Setup)
 
 1. Open VS Code and create a new project. To create a project, from the start screen of VS Code, type `Command+Shift+P` to bring up the command bar and start typing `SFDX: Create Project with Manifest` to search for the command. Click enter when you have selected the command.
 
@@ -47,14 +47,14 @@ If you already have a `package.xml` file in your Force.com IDE project, you can 
    > NOTICE: If you want to connect to a sandbox org, edit your `sfdx-project.json` file to set `sfdcLoginUrl` to `https://test.salesforce.com` before you authorize the org.
 
 1. Close the browser tab and return to VS Code.
-1. Right click inside of the `package.xml` file and click the command `SFDX: Retrieve This Source From Org`
+1. Right-click inside of the `package.xml` file and click the command `SFDX: Retrieve This Source From Org`
 1. The source will now be downloaded into the folder specified in the `sfdx-project.json` file. The default is `force-app/main/default`.
 
-Your project is now migrated from Force.com IDE to VS Code. You can continue to work like normal using your new code editor. For more information about this process see the document on [Org Development Model](wiki/org-development-model).
+Your project is now migrated from Force.com IDE to VS Code. You can continue to work like normal using your new code editor. For more information about this process see the document on [Org Development Model](org-development-model).
 
 ## Migrate by Conversion (advanced)
 
-The second option for migrating your project is to do an in-place convert. This option is a little more complex, but will save you from having to download all of your metadata and it provides the option of preserving version control history. Before you begin, ensure you have your machine configured correctly for [Salesforce Development with VS Code](wiki/Computer-Setup)
+The second option for migrating your project is to do an in-place convert. This option is a little more complex but will save you from having to download all of your metadata and it provides the option of preserving version control history. Before you begin, ensure you have your machine configured correctly for [Salesforce Development with VS Code](Computer-Setup)
 
 1. To begin, let's assume our project is in the following format.
 
@@ -107,20 +107,20 @@ The second option for migrating your project is to do an in-place convert. This 
    $ mkdir ./src/main/default
    ```
 
-1. Now you have your project setup it is time to convert the metadata to the new [source format](wiki/Source-Format). To convert, run the following command.
+1. Now you have your project setup it is time to convert the metadata to the new [source format](Source-Format). To convert, run the following command.
 
 
     ```bash
     $ sfdx force:mdapi:convert --rootdir ./src --outputdir ./tmpsrc
     ```
 
-1. With the source in the new format and the folder structure setup, you can copy the new metadata into the correct place.
+1. With the source in the new format and the folder structure set up, you can copy the new metadata into the correct place.
 
    ```bash
    $ mv ./tmpsrc ./src/main/default
    ```
 
-1. Finnally, delete the old source.
+1. Finally, delete the old source.
 
    ```bash
    $ rm -rf ./tmpsrc
