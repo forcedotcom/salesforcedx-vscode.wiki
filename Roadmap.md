@@ -38,7 +38,7 @@ Legend of annotations:
 
 ### Fundamentals
 
-- [ ] :rocket: [Develop Against any Org](wiki/Develop-Against-Any-Org-in-Visual-Studio-Code)
+- [ ] :rocket: [Develop Against any Org](Develop-Against-Any-Org-in-Visual-Studio-Code)
   - [x] Preview Release
   - [ ] :rocket: General Availibility (Winter '19)
 - [ ] :rocket: Metrics & Reporting of Feature Usage
@@ -76,5 +76,5 @@ Legend of annotations:
 - [ ] [Code Coverage Reporting & UI](https://github.com/forcedotcom/salesforcedx-vscode/issues/629) (Spring '19)
 
 ### Documentation
-- [x] Migrating from Force.com IDE to VS Code](wiki/Migrate-From-Forcecom-IDE-to-Visual-Studio-Code)
+- [x] [Migrating from Force.com IDE to VS Code](Migrate-From-Forcecom-IDE-to-Visual-Studio-Code)
 - [ ] Migrating from Mavens Mate to VS Code
