@@ -1,4 +1,4 @@
-The latest release of the Salesforce Extensions for VS Code and the Salesforce CLI added a preview of basic support for developing against non-scratch orgs. This means you can now use VS Code with your `package.xml` file against Scratch Orgs, Developer Edition Orgs, etc. This release is limited in functionality as it is a preview and we suggest you only use it to evaluate features and provide us with [feedback](#bugs-and-feedback) - it is not recommended to use in your day to day work yet.
+The latest release of the Salesforce Extensions for VS Code and the Salesforce CLI added an open beta of basic support for developing against non-scratch orgs. This means you can now use VS Code with your `package.xml` file against Scratch Orgs, Developer Edition Orgs, etc. This release is limited in functionality as it is an open beta and we suggest you only use it to evaluate features and provide us with [feedback](#bugs-and-feedback) - it is not recommended to use in your day to day work yet.
 
 ![Demo](images/changeset-demo.gif)
 
@@ -13,32 +13,11 @@ The latest release of the Salesforce Extensions for VS Code and the Salesforce C
 
 ## Preview Setup
 
-Before you can use the features discussed in this article you will need to install the preview release of the Salesforce CLI and enable the preview features in VS Code. You can do this by running the following commands.
+Before you can use the features discussed in this article you will need to install the latest release of the Salesforce CLI. You can do this by running the following command.
 
 ```
-sfdx plugins:install salesforcedx@pre-release
+sfdx update
 ```
-
-> NOTE: When you are done testing out these features you will need go back to the stable release of the CLI using the following command.
-
-```
-sfdx plugins:install salesforcedx
-```
-
-Next you need to enable the feature in VS Code.
-
-To open your user and workspace settings, use the following VS Code menu command:
-
-On Windows/Linux - **File > Preferences > Settings**  
-On macOS - **Code > Preferences > Settings**
-
-Set the following setting in your user settings.
-
-```
-"salesforcedx-vscode-core.change_set_based_tools.enabled": true
-```
-
-Close and reopen Visual Studio Code.
 
 ## Getting Started
 
