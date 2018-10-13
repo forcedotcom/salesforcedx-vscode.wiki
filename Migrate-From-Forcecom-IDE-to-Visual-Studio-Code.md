@@ -6,7 +6,7 @@ With the latest release of the Salesforce Extensions for Visual Studio Code, you
 1. [Migrate using Package.xml (easy)](#migrate-using-packagexml-easy)
 1. [Migrate by Conversion (advanced)](#migrate-by-conversion-advanced)
 
-> WARNING: The features mentioned in this article are only available in preview. See [Develop Against Any Org in Visual Studio Code](develop-against-any-org-in-visual-studio-code) for instructions on how to enable the preview.
+> WARNING: The features mentioned in this article are in beta. If you find any bugs or have feedback please open a GitHub issue.
 
 ## Why You Need to Migrate
 
