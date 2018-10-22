@@ -40,7 +40,7 @@ Legend of annotations:
 
 - [ ] :rocket: [Develop Against any Org](Develop-Against-Any-Org-in-Visual-Studio-Code)
   - [x] Preview Release
-  - [ ] :rocket: General Availibility (Winter '19)
+  - [ ] :rocket: [General Availibility](https://github.com/forcedotcom/salesforcedx-vscode/wiki/Org-Development-Model:-Road-to-GA) (Winter '19)
   - [ ] 💪 [Manifest Editor](https://github.com/forcedotcom/salesforcedx-vscode/issues/688)
 - [ ] :rocket: Metrics & Reporting of Feature Usage
   - [x] Basic Analytics
