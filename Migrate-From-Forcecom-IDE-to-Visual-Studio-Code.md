@@ -88,10 +88,22 @@ The second option for migrating your project is to do an in-place convert. This 
 
    ```bash
    $ mv ../tempproj/sfdx-project.json ./sfdx-project.json
-   $ mv ../tempproj/confg ./config
+   $ mv ../tempproj/config ./config
    ```
 
    > NOTICE: If you are using source control you will likely want to make commits at various steps along the way.
+
+1. The default `sfdx-project.json` assumes your source code is in the `force-app` folder. You can use this, but in our case we are assuming `src`. You will need to change the following in the `sfdx-project.json`.
+
+   ```
+   {
+    "packageDirectories": [
+        {
+            "path": "src",
+            "default": true,
+        }
+    ],
+   ```
 
 1. Next, move your current source into a new folder.
 
