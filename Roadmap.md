@@ -57,7 +57,7 @@ Legend of annotations:
 - [ ] [Deploy Code on File Save](https://github.com/forcedotcom/salesforcedx-vscode/issues/577) (Spring '19)
 
 ### Code
-- [ ] [Apex Code Folding Regions](https://github.com/forcedotcom/salesforcedx-vscode/issues/508) (Winter '19)
+- [x] [Apex Code Folding Regions](https://github.com/forcedotcom/salesforcedx-vscode/issues/508) (Winter '19)
 - [ ] Apex Code Refactoring (Spring '19 & Summer '19)
   - [ ] Rename symbol
   - [ ] Extract Variable/Constant
@@ -69,9 +69,9 @@ Legend of annotations:
 
 ### Test & Debug
 - [x] [Test Explorer UI](https://github.com/forcedotcom/salesforcedx-vscode/blob/master/packages/salesforcedx-vscode-core/README.md#explore-your-apex-tests)
-- [ ] :rocket: [Replay Debugger](https://github.com/forcedotcom/salesforcedx-vscode/blob/master/packages/salesforcedx-vscode-apex-replay-debugger/README.md#apex-replay-debugger-for-visual-studio-code-beta)
+- [x] :rocket: [Replay Debugger](https://github.com/forcedotcom/salesforcedx-vscode/blob/master/packages/salesforcedx-vscode-apex-replay-debugger/README.md#apex-replay-debugger-for-visual-studio-code-beta)
   - [x] Preview Release
-  - [ ] :rocket: General Availibility (Winter '19)
+  - [x] :rocket: General Availibility (Winter '19)
 - [ ] [Replay Debugger: Debug Tests](https://github.com/forcedotcom/salesforcedx-vscode/issues/625) (Spring '19)
 - [ ] [Code Coverage Reporting & UI](https://github.com/forcedotcom/salesforcedx-vscode/issues/629) (Spring '19)
 
