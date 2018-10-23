@@ -7,6 +7,7 @@ This document outlines the remaining work to be done on the Salesforce CLI and V
 ## VS Code
 In order to GA org development model in VS Code we need to fix up common problems and improve reliability. 
 
+### Github Issues
 * [ ] [SFDX: Authorize an Org (Allow Selection of Org Login Url)](https://github.com/forcedotcom/salesforcedx-vscode/issues/610)	
 * [ ] [SFDX: Retrieve Source from Org with command palette](https://github.com/forcedotcom/salesforcedx-vscode/issues/582)	
 * [ ] [SFDX: Deploy All Open Tabs](https://github.com/forcedotcom/salesforcedx-vscode/issues/578)	
@@ -18,3 +19,7 @@ In order to GA org development model in VS Code we need to fix up common problem
 * [ ] [Step incorrect for source conversion at Migrate From Forcecom IDE to Visual Studio Code](https://github.com/forcedotcom/salesforcedx-vscode/issues/692)
 * [ ] [Hide Retreive/Deploy Commands on Invalid Folders](https://github.com/forcedotcom/salesforcedx-vscode/issues/690)
 * [ ] [Manifest Editor](https://github.com/forcedotcom/salesforcedx-vscode/issues/688)
+
+### Internal Issues
+* [ ] [[SFDX: Retrieve Source from Org] command should prompt the user for a manifest file if run on the project's manifest directory](https://gus.my.salesforce.com/a07B0000005OgRqIAK)
+* [ ] ["SFDX: Retrieve Source from Org" command should also output a cancel message to the ouput console as well.](https://gus.my.salesforce.com/a07B0000005Q1apIAC)
