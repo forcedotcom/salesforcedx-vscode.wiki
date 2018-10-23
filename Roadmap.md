@@ -40,11 +40,11 @@ Legend of annotations:
 
 - [ ] :rocket: [Develop Against any Org](Develop-Against-Any-Org-in-Visual-Studio-Code)
   - [x] Preview Release
-  - [ ] :rocket: [General Availibility](https://github.com/forcedotcom/salesforcedx-vscode/wiki/Org-Development-Model:-Road-to-GA) (Winter '19)
+  - [ ] :rocket: [General Availibility](https://github.com/forcedotcom/salesforcedx-vscode/wiki/Org-Development-Model:-Road-to-GA) (Spring '19)
   - [ ] 💪 [Manifest Editor](https://github.com/forcedotcom/salesforcedx-vscode/issues/688)
-- [ ] :rocket: Metrics & Reporting of Feature Usage
+- [x] :rocket: Metrics & Reporting of Feature Usage
   - [x] Basic Analytics
-  - [ ] :rocket: Extention Feature Usage (Winter '19)
+  - [x] :rocket: Extention Feature Usage
 - [ ] :rocket: :octocat: [Include force:source:deploy errors in problem view](https://github.com/forcedotcom/salesforcedx-vscode/issues/588)
 - [ ] [Support Versions of Java >8](https://github.com/forcedotcom/salesforcedx-vscode/issues/398) (Spring '19)
 
