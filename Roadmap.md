@@ -66,6 +66,7 @@ Legend of annotations:
   - [ ] Declare Missing Methods
 - [ ] Improved Aura Language Support
 - [ ] :muscle: [Apex Code Formatting](https://github.com/forcedotcom/salesforcedx-vscode/issues/95)
+  - [ ] :octocat: [Apex Prettier](https://github.com/dangmai/prettier-plugin-apex)
 - [ ] :muscle: [Apex Code Completion Improvements](https://github.com/forcedotcom/salesforcedx-vscode/issues/575)
 
 ### Test & Debug
