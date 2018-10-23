@@ -44,8 +44,8 @@ Legend of annotations:
   - [ ] 💪 [Manifest Editor](https://github.com/forcedotcom/salesforcedx-vscode/issues/688)
 - [x] :rocket: Metrics & Reporting of Feature Usage
   - [x] Basic Analytics
-  - [x] :rocket: Extention Feature Usage
-- [ ] :rocket: :octocat: [Include force:source:deploy errors in problem view](https://github.com/forcedotcom/salesforcedx-vscode/issues/588)
+  - [x] Extention Feature Usage
+- [ ] 🚀 :octocat: [Include force:source:deploy errors in problem view](https://github.com/forcedotcom/salesforcedx-vscode/issues/588)
 - [ ] [Support Versions of Java >8](https://github.com/forcedotcom/salesforcedx-vscode/issues/398) (Spring '19)
 
 ### Productivity
@@ -59,8 +59,8 @@ Legend of annotations:
 
 ### Code
 - [x] [Apex Code Folding Regions](https://github.com/forcedotcom/salesforcedx-vscode/issues/508) (Winter '19)
-- [ ] Apex Code Refactoring (Spring '19 & Summer '19)
-  - [ ] Rename symbol
+- [ ] 🚀 Apex Code Refactoring (Spring '19)
+  - [ ] 🚀 Rename symbol
   - [ ] Extract Variable/Constant
   - [ ] Extract Method
   - [ ] Declare Missing Methods
@@ -70,9 +70,9 @@ Legend of annotations:
 
 ### Test & Debug
 - [x] [Test Explorer UI](https://github.com/forcedotcom/salesforcedx-vscode/blob/master/packages/salesforcedx-vscode-core/README.md#explore-your-apex-tests)
-- [x] :rocket: [Replay Debugger](https://github.com/forcedotcom/salesforcedx-vscode/blob/master/packages/salesforcedx-vscode-apex-replay-debugger/README.md#apex-replay-debugger-for-visual-studio-code-beta)
+- [x] [Replay Debugger](https://github.com/forcedotcom/salesforcedx-vscode/blob/master/packages/salesforcedx-vscode-apex-replay-debugger/README.md#apex-replay-debugger-for-visual-studio-code-beta)
   - [x] Preview Release
-  - [x] :rocket: General Availibility (Winter '19)
+  - [x] General Availibility (Winter '19)
 - [ ] [Replay Debugger: Debug Tests](https://github.com/forcedotcom/salesforcedx-vscode/issues/625) (Spring '19)
 - [ ] [Code Coverage Reporting & UI](https://github.com/forcedotcom/salesforcedx-vscode/issues/629) (Spring '19)
 
