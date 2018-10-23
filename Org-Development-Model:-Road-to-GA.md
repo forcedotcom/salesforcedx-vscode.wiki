@@ -7,4 +7,4 @@ This document outlines the remaining work to be done on the Salesforce CLI and V
 ## VS Code
 In order to GA org development model in VS Code we need to fix up common problems and improve reliability. 
 
-[Org Development Model GA Milestone](https://github.com/forcedotcom/salesforcedx-vscode/milestone/50)
+[Org Development Model GA Milestone](https://github.com/forcedotcom/salesforcedx-vscode/milestone/5)
