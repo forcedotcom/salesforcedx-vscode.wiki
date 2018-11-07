@@ -15,10 +15,12 @@ In order to GA org development model in VS Code we need to fix up common problem
 * [ ] [Retrieve and Deploy to sandbox is very slow](https://github.com/forcedotcom/salesforcedx-vscode/issues/594)
 * [ ] [Manifest doesn't influence deployment from folder](https://github.com/forcedotcom/salesforcedx-vscode/issues/586)
 * [ ] [SFDX: Retrieve Source from Org with command palette](https://github.com/forcedotcom/salesforcedx-vscode/issues/582)
+* Retrieve managed/unmanaged package by name
+* Retrieve metadata by name
+* [Conflict Detection on Deploy](https://github.com/forcedotcom/salesforcedx-vscode/issues/633)
 
 * [ ] [Step incorrect for source conversion at Migrate From Forcecom IDE to Visual Studio Code](https://github.com/forcedotcom/salesforcedx-vscode/issues/692)
 * [ ] [Hide Retreive/Deploy Commands on Invalid Folders](https://github.com/forcedotcom/salesforcedx-vscode/issues/690)
-* [ ] [Manifest Editor](https://github.com/forcedotcom/salesforcedx-vscode/issues/688)
 
 ### Internal Issues
 * [ ] [[SFDX: Retrieve Source from Org] command should prompt the user for a manifest file if run on the project's manifest directory](https://gus.my.salesforce.com/a07B0000005OgRqIAK)
