@@ -46,7 +46,7 @@ Legend of annotations:
 - [ ] :rocket: [Develop Against any Org](Develop-Against-Any-Org-in-Visual-Studio-Code)
   - [x] Preview Release
   - [ ] :rocket: [General Availibility](https://github.com/forcedotcom/salesforcedx-vscode/milestone/5) (Spring '19)
-  - [ ] 💪 [Manifest Editor](https://github.com/forcedotcom/salesforcedx-vscode/issues/688) (Winter '20)
+  - [ ] 💪 [Manifest Editor](https://github.com/forcedotcom/salesforcedx-vscode/issues/688) (Summer '19)
 - [ ] [Deployment Speed]()
 
 ### Productivity
@@ -60,7 +60,7 @@ Legend of annotations:
 - Commands & Templating
   - [ ] [Create Static Resources Command](https://github.com/forcedotcom/salesforcedx-vscode/issues/471) (Summer '19)
 - [ ] SOQL Language Features & Tools
-  - [ ] [SOQL Grammar & Language Server](https://github.com/forcedotcom/salesforcedx-vscode/issues/626) (Spring '19)
+  - [ ] [SOQL Grammar & Language Server](https://github.com/forcedotcom/salesforcedx-vscode/issues/626) (Summer '19)
   - [ ] [SOQL Query Results View](https://github.com/forcedotcom/salesforcedx-vscode/issues/627) (Summer '19)
   - [ ] [SOQL Query Builder](#) (Winter '20)
 
