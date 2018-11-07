@@ -43,10 +43,11 @@ Legend of annotations:
   - [x] Extention Feature Usage
 - [x] :octocat: [Include force:source:deploy errors in problem view](https://github.com/forcedotcom/salesforcedx-vscode/issues/588)
 - [ ] [Support Versions of Java >8](https://github.com/forcedotcom/salesforcedx-vscode/issues/398) (Spring '19)
-- :rocket: [Develop Against any Org](Develop-Against-Any-Org-in-Visual-Studio-Code)
+- [ ] :rocket: [Develop Against any Org](Develop-Against-Any-Org-in-Visual-Studio-Code)
   - [x] Preview Release
   - [ ] :rocket: [General Availibility](https://github.com/forcedotcom/salesforcedx-vscode/milestone/5) (Spring '19)
-- [ ] Deployment Speed()
+  - [ ] 💪 [Manifest Editor](https://github.com/forcedotcom/salesforcedx-vscode/issues/688) (Winter '20)
+- [ ] [Deployment Speed]()
 
 ### Productivity
 
@@ -62,7 +63,6 @@ Legend of annotations:
   - [ ] [SOQL Grammar & Language Server](https://github.com/forcedotcom/salesforcedx-vscode/issues/626) (Spring '19)
   - [ ] [SOQL Query Results View](https://github.com/forcedotcom/salesforcedx-vscode/issues/627) (Summer '19)
   - [ ] [SOQL Query Builder](#) (Winter '20)
-- [ ] 💪 [Manifest Editor](https://github.com/forcedotcom/salesforcedx-vscode/issues/688) (Winter '20)
 
 ### Code
 
