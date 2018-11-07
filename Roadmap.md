@@ -20,9 +20,9 @@ In the roadmap below some of the features will be marked with the release to ind
 
 | Release Name | API Version     | Release Date |
 | ------------ | --------------- | ------------ |
-| Winter '19   | 44.0 <!--216--> | 2019-10-12   |
 | Spring '19   | 45.0 <!--218--> | 2019-02-08   |
 | Summer '19   | 46.0 <!--220--> | 2019-06-14   |
+| Winter '20   | 47.0 <!--222--> | 2019-10-12   |
 
 Legend of annotations:
 
