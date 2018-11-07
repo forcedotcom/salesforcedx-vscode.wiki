@@ -43,26 +43,26 @@ Legend of annotations:
   - [x] Extention Feature Usage
 - [x] :octocat: [Include force:source:deploy errors in problem view](https://github.com/forcedotcom/salesforcedx-vscode/issues/588)
 - [ ] [Support Versions of Java >8](https://github.com/forcedotcom/salesforcedx-vscode/issues/398) (Spring '19)
-- [ ] :rocket: [Develop Against any Org](Develop-Against-Any-Org-in-Visual-Studio-Code)
+- :rocket: [Develop Against any Org](Develop-Against-Any-Org-in-Visual-Studio-Code)
   - [x] Preview Release
-  - [ ] :rocket: [General Availibility](https://github.com/forcedotcom/salesforcedx-vscode/wiki/Org-Development-Model:-Road-to-GA) (Spring '19)
-  - [ ] 💪 [Manifest Editor](https://github.com/forcedotcom/salesforcedx-vscode/issues/688) (Summer '19)
-- [ ] Deployment Speed
+  - [ ] :rocket: [General Availibility](https://github.com/forcedotcom/salesforcedx-vscode/milestone/5) (Spring '19)
+- [ ] Deployment Speed()
 
 ### Productivity
 
-- [ ] [Org Picker UI](https://github.com/forcedotcom/salesforcedx-vscode/issues/623) (Spring '19)
-- [ ] [Deploy Code on File Save](https://github.com/forcedotcom/salesforcedx-vscode/issues/577) (Spring '19)
-- [ ] [Delete & Clean Scratch Orgs](https://github.com/forcedotcom/salesforcedx-vscode/issues/624) (Spring '19)
+- Org Management
+  - [ ] [Org Picker UI](https://github.com/forcedotcom/salesforcedx-vscode/issues/623) (Spring '19)
+  - [ ] [Delete & Clean Scratch Orgs](https://github.com/forcedotcom/salesforcedx-vscode/issues/624) (Spring '19)
+  - [ ] [Switch Orgs when Switching Branches](https://github.com/forcedotcom/salesforcedx-vscode/issues/689) (Summer '19)
 - [ ] [Adopt Prettier as Default Formatter for Salesforce Delopment](https://github.com/forcedotcom/salesforcedx-vscode/issues/707) (Spring '19)
 - [ ] [Improved Project Create Process](https://github.com/forcedotcom/salesforcedx-vscode/issues/705) (Summer '19)
-- [ ] [Switch Orgs when Switching Branches](https://github.com/forcedotcom/salesforcedx-vscode/issues/689) (Summer '19)
-- [ ] [Create Static Resources Command](https://github.com/forcedotcom/salesforcedx-vscode/issues/471) (Summer '19)
-- [ ] [Clear output log before executing new command (with preference)](https://github.com/forcedotcom/salesforcedx-vscode/issues/73) (Summer '19)
+- Commands & Templating
+  - [ ] [Create Static Resources Command](https://github.com/forcedotcom/salesforcedx-vscode/issues/471) (Summer '19)
 - [ ] SOQL Language Features & Tools
   - [ ] [SOQL Grammar & Language Server](https://github.com/forcedotcom/salesforcedx-vscode/issues/626) (Spring '19)
   - [ ] [SOQL Query Results View](https://github.com/forcedotcom/salesforcedx-vscode/issues/627) (Summer '19)
   - [ ] [SOQL Query Builder](#) (Winter '20)
+- [ ] 💪 [Manifest Editor](https://github.com/forcedotcom/salesforcedx-vscode/issues/688) (Winter '20)
 
 ### Code
 
@@ -83,11 +83,12 @@ Legend of annotations:
 - [x] [Test Explorer UI](https://github.com/forcedotcom/salesforcedx-vscode/blob/master/packages/salesforcedx-vscode-core/README.md#explore-your-apex-tests)
 - [x] [Replay Debugger](https://github.com/forcedotcom/salesforcedx-vscode/blob/master/packages/salesforcedx-vscode-apex-replay-debugger/README.md#apex-replay-debugger-for-visual-studio-code-beta)
   - [x] Preview Release
-  - [x] General Availibility (Winter '19)
-- [ ] [Replay Debugger: Debug Tests](https://github.com/forcedotcom/salesforcedx-vscode/issues/625) (Spring '19)
+  - [x] General Availibility
+  - [ ] [Replay Debugger: Debug Tests](https://github.com/forcedotcom/salesforcedx-vscode/issues/625) (Spring '19)
 - [ ] [Code Coverage Reporting & UI](https://github.com/forcedotcom/salesforcedx-vscode/issues/629) (Spring '19)
 
 ### Documentation
 
 - [x] [Migrating from Force.com IDE to VS Code](Migrate-From-Forcecom-IDE-to-Visual-Studio-Code)
 - [ ] Migrating from Mavens Mate to VS Code
+- [ ] Getting Started Tutorial
