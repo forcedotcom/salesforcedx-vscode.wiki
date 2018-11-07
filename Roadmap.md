@@ -18,21 +18,21 @@ At Salesforce, our planning revolves around the three release per year cycle of 
 
 In the roadmap below some of the features will be marked with the release to indicate the approximate timeframe they will be delivered.
 
-| Release Name | API Version    | Release Date |
-| ------------ | -------------- | ------------ |
-| Winter '19   | 44.0 <!--216-->| 2019-10-12   |
-| Spring '19   | 45.0 <!--218-->| 2019-02-08   |
-| Summer '19   | 46.0 <!--220-->| 2019-06-14   |
+| Release Name | API Version     | Release Date |
+| ------------ | --------------- | ------------ |
+| Winter '19   | 44.0 <!--216--> | 2019-10-12   |
+| Spring '19   | 45.0 <!--218--> | 2019-02-08   |
+| Summer '19   | 46.0 <!--220--> | 2019-06-14   |
 
 Legend of annotations:
 
-| Mark       | Description      |
-| ---------- | ---------------- |
-| open box   | work not started - scheduled |
-| check mark | work completed   |
-| :rocket:   | on-going work    |
-| :muscle:   | stretch goal - unclear timeline    |
-| :octocat:  | community contributed |
+| Mark       | Description                     |
+| ---------- | ------------------------------- |
+| open box   | work not started - scheduled    |
+| check mark | work completed                  |
+| :rocket:   | on-going work                   |
+| :muscle:   | stretch goal - unclear timeline |
+| :octocat:  | community contributed           |
 
 ## Features
 
@@ -42,11 +42,12 @@ Legend of annotations:
   - [x] Preview Release
   - [ ] :rocket: [General Availibility](https://github.com/forcedotcom/salesforcedx-vscode/wiki/Org-Development-Model:-Road-to-GA) (Spring '19)
   - [ ] 💪 [Manifest Editor](https://github.com/forcedotcom/salesforcedx-vscode/issues/688)
-- [x] :rocket: Metrics & Reporting of Feature Usage
+- [x] Metrics & Reporting of Feature Usage
   - [x] Basic Analytics
   - [x] Extention Feature Usage
-- [ ] 🚀 :octocat: [Include force:source:deploy errors in problem view](https://github.com/forcedotcom/salesforcedx-vscode/issues/588)
+- [x] :octocat: [Include force:source:deploy errors in problem view](https://github.com/forcedotcom/salesforcedx-vscode/issues/588)
 - [ ] [Support Versions of Java >8](https://github.com/forcedotcom/salesforcedx-vscode/issues/398) (Spring '19)
+- [ ] Deployment Speed
 
 ### Productivity
 
@@ -56,9 +57,16 @@ Legend of annotations:
 - [ ] SOQL Language Features & Tools
   - [ ] [SOQL Grammar & Language Server](https://github.com/forcedotcom/salesforcedx-vscode/issues/626) (Spring '19)
   - [ ] [SOQL Query Results View](https://github.com/forcedotcom/salesforcedx-vscode/issues/627)
+  - [ ] [SOQL Query Builder]()
+- [Improved Project Create Process](https://github.com/forcedotcom/salesforcedx-vscode/issues/705)
+- [Switch Orgs when Switching Branches](https://github.com/forcedotcom/salesforcedx-vscode/issues/689)
+- [Create Static Resources Command](https://github.com/forcedotcom/salesforcedx-vscode/issues/471)
+- [Clear output log before executing new command (with preference)](https://github.com/forcedotcom/salesforcedx-vscode/issues/73)
+- [Adopt Prettier as Default Formatter for Salesforce Delopment](https://github.com/forcedotcom/salesforcedx-vscode/issues/707)
 
 ### Code
-- [x] [Apex Code Folding Regions](https://github.com/forcedotcom/salesforcedx-vscode/issues/508) (Winter '19)
+
+- [x] [Apex Code Folding Regions](https://github.com/forcedotcom/salesforcedx-vscode/issues/508)
 - [ ] 🚀 Apex Code Refactoring (Spring '19)
   - [ ] 🚀 Rename symbol
   - [ ] Extract Variable/Constant
@@ -68,8 +76,10 @@ Legend of annotations:
 - [ ] :muscle: [Apex Code Formatting](https://github.com/forcedotcom/salesforcedx-vscode/issues/95)
   - [ ] :octocat: [Apex Prettier](https://github.com/dangmai/prettier-plugin-apex)
 - [ ] :muscle: [Apex Code Completion Improvements](https://github.com/forcedotcom/salesforcedx-vscode/issues/575)
+- [ ] [Improved Apex Language Support for ".apex" execute anonymous files](https://github.com/forcedotcom/salesforcedx-vscode/issues/441)
 
 ### Test & Debug
+
 - [x] [Test Explorer UI](https://github.com/forcedotcom/salesforcedx-vscode/blob/master/packages/salesforcedx-vscode-core/README.md#explore-your-apex-tests)
 - [x] [Replay Debugger](https://github.com/forcedotcom/salesforcedx-vscode/blob/master/packages/salesforcedx-vscode-apex-replay-debugger/README.md#apex-replay-debugger-for-visual-studio-code-beta)
   - [x] Preview Release
@@ -78,5 +88,6 @@ Legend of annotations:
 - [ ] [Code Coverage Reporting & UI](https://github.com/forcedotcom/salesforcedx-vscode/issues/629) (Spring '19)
 
 ### Documentation
+
 - [x] [Migrating from Force.com IDE to VS Code](Migrate-From-Forcecom-IDE-to-Visual-Studio-Code)
 - [ ] Migrating from Mavens Mate to VS Code
