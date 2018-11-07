@@ -43,10 +43,10 @@ Legend of annotations:
   - [x] Extention Feature Usage
 - [x] :octocat: [Include force:source:deploy errors in problem view](https://github.com/forcedotcom/salesforcedx-vscode/issues/588)
 - [ ] [Support Versions of Java >8](https://github.com/forcedotcom/salesforcedx-vscode/issues/398) (Spring '19)
-- [ ] :rocket: [Develop Against any Org](Develop-Against-Any-Org-in-Visual-Studio-Code)
+- [ ] 🚀 [Develop Against any Org](Develop-Against-Any-Org-in-Visual-Studio-Code)
   - [x] Preview Release
-  - [ ] :rocket: [General Availibility](https://github.com/forcedotcom/salesforcedx-vscode/milestone/5) (Spring '19)
-  - [ ] 💪 [Manifest Editor](https://github.com/forcedotcom/salesforcedx-vscode/issues/688) (Summer '19)
+  - [ ] 🚀 [General Availibility](https://github.com/forcedotcom/salesforcedx-vscode/milestone/5) (Spring '19)
+  - [ ] [Manifest Editor](https://github.com/forcedotcom/salesforcedx-vscode/issues/688) (Summer '19)
 - [ ] [Deployment Speed]()
 
 ### Productivity
@@ -67,16 +67,16 @@ Legend of annotations:
 ### Code
 
 - [x] [Apex Code Folding Regions](https://github.com/forcedotcom/salesforcedx-vscode/issues/508)
-- [ ] 🚀 Apex Code Refactoring (Spring '19 & Summer '19)
-  - [ ] 🚀 Rename symbol
+- [ ] 🚀 Apex Code Refactoring (Spring '19)
+  - [ ] Rename symbol
   - [ ] Extract Variable/Constant
   - [ ] Extract Method
   - [ ] Declare Missing Methods
 - [ ] 🚀 Improved Aura Language Support (Spring '19)
-- [ ] :muscle: [Apex Code Formatting](https://github.com/forcedotcom/salesforcedx-vscode/issues/95)
-  - [ ] :octocat: [Apex Prettier](https://github.com/dangmai/prettier-plugin-apex) (Summer '19)
-- [ ] :muscle: [Apex Code Completion Improvements](https://github.com/forcedotcom/salesforcedx-vscode/issues/575) (Summer '19)
+- [ ] [Apex Code Completion Improvements](https://github.com/forcedotcom/salesforcedx-vscode/issues/575) (Summer '19)
 - [ ] [Improved Apex Language Support for ".apex" execute anonymous files](https://github.com/forcedotcom/salesforcedx-vscode/issues/441) (Summer '19)
+- [ ] 💪 [Apex Code Formatting](https://github.com/forcedotcom/salesforcedx-vscode/issues/95)
+  - [ ] :octocat: [Apex Prettier](https://github.com/dangmai/prettier-plugin-apex) (Summer '19)
 
 ### Test & Debug
 
