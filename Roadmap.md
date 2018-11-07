@@ -38,15 +38,15 @@ Legend of annotations:
 
 ### Fundamentals
 
-- [ ] :rocket: [Develop Against any Org](Develop-Against-Any-Org-in-Visual-Studio-Code)
-  - [x] Preview Release
-  - [ ] :rocket: [General Availibility](https://github.com/forcedotcom/salesforcedx-vscode/wiki/Org-Development-Model:-Road-to-GA) (Spring '19)
-  - [ ] 💪 [Manifest Editor](https://github.com/forcedotcom/salesforcedx-vscode/issues/688)
 - [x] Metrics & Reporting of Feature Usage
   - [x] Basic Analytics
   - [x] Extention Feature Usage
 - [x] :octocat: [Include force:source:deploy errors in problem view](https://github.com/forcedotcom/salesforcedx-vscode/issues/588)
 - [ ] [Support Versions of Java >8](https://github.com/forcedotcom/salesforcedx-vscode/issues/398) (Spring '19)
+- [ ] :rocket: [Develop Against any Org](Develop-Against-Any-Org-in-Visual-Studio-Code)
+  - [x] Preview Release
+  - [ ] :rocket: [General Availibility](https://github.com/forcedotcom/salesforcedx-vscode/wiki/Org-Development-Model:-Road-to-GA) (Spring '19)
+  - [ ] 💪 [Manifest Editor](https://github.com/forcedotcom/salesforcedx-vscode/issues/688) (Summer '19)
 - [ ] Deployment Speed
 
 ### Productivity
@@ -54,29 +54,29 @@ Legend of annotations:
 - [ ] [Org Picker UI](https://github.com/forcedotcom/salesforcedx-vscode/issues/623) (Spring '19)
 - [ ] [Deploy Code on File Save](https://github.com/forcedotcom/salesforcedx-vscode/issues/577) (Spring '19)
 - [ ] [Delete & Clean Scratch Orgs](https://github.com/forcedotcom/salesforcedx-vscode/issues/624) (Spring '19)
+- [ ] [Adopt Prettier as Default Formatter for Salesforce Delopment](https://github.com/forcedotcom/salesforcedx-vscode/issues/707) (Spring '19)
+- [ ] [Improved Project Create Process](https://github.com/forcedotcom/salesforcedx-vscode/issues/705) (Summer '19)
+- [ ] [Switch Orgs when Switching Branches](https://github.com/forcedotcom/salesforcedx-vscode/issues/689) (Summer '19)
+- [ ] [Create Static Resources Command](https://github.com/forcedotcom/salesforcedx-vscode/issues/471) (Summer '19)
+- [ ] [Clear output log before executing new command (with preference)](https://github.com/forcedotcom/salesforcedx-vscode/issues/73) (Summer '19)
 - [ ] SOQL Language Features & Tools
   - [ ] [SOQL Grammar & Language Server](https://github.com/forcedotcom/salesforcedx-vscode/issues/626) (Spring '19)
-  - [ ] [SOQL Query Results View](https://github.com/forcedotcom/salesforcedx-vscode/issues/627)
-  - [ ] [SOQL Query Builder]()
-- [Improved Project Create Process](https://github.com/forcedotcom/salesforcedx-vscode/issues/705)
-- [Switch Orgs when Switching Branches](https://github.com/forcedotcom/salesforcedx-vscode/issues/689)
-- [Create Static Resources Command](https://github.com/forcedotcom/salesforcedx-vscode/issues/471)
-- [Clear output log before executing new command (with preference)](https://github.com/forcedotcom/salesforcedx-vscode/issues/73)
-- [Adopt Prettier as Default Formatter for Salesforce Delopment](https://github.com/forcedotcom/salesforcedx-vscode/issues/707)
+  - [ ] [SOQL Query Results View](https://github.com/forcedotcom/salesforcedx-vscode/issues/627) (Summer '19)
+  - [ ] [SOQL Query Builder](#) (Winter '20)
 
 ### Code
 
 - [x] [Apex Code Folding Regions](https://github.com/forcedotcom/salesforcedx-vscode/issues/508)
-- [ ] 🚀 Apex Code Refactoring (Spring '19)
+- [ ] 🚀 Apex Code Refactoring (Spring '19 & Summer '19)
   - [ ] 🚀 Rename symbol
   - [ ] Extract Variable/Constant
   - [ ] Extract Method
   - [ ] Declare Missing Methods
-- [ ] Improved Aura Language Support
+- [ ] 🚀 Improved Aura Language Support (Spring '19)
 - [ ] :muscle: [Apex Code Formatting](https://github.com/forcedotcom/salesforcedx-vscode/issues/95)
-  - [ ] :octocat: [Apex Prettier](https://github.com/dangmai/prettier-plugin-apex)
-- [ ] :muscle: [Apex Code Completion Improvements](https://github.com/forcedotcom/salesforcedx-vscode/issues/575)
-- [ ] [Improved Apex Language Support for ".apex" execute anonymous files](https://github.com/forcedotcom/salesforcedx-vscode/issues/441)
+  - [ ] :octocat: [Apex Prettier](https://github.com/dangmai/prettier-plugin-apex) (Summer '19)
+- [ ] :muscle: [Apex Code Completion Improvements](https://github.com/forcedotcom/salesforcedx-vscode/issues/575) (Summer '19)
+- [ ] [Improved Apex Language Support for ".apex" execute anonymous files](https://github.com/forcedotcom/salesforcedx-vscode/issues/441) (Summer '19)
 
 ### Test & Debug
 
