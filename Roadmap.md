@@ -77,6 +77,7 @@ Legend of annotations:
 - [ ] [Improved Apex Language Support for ".apex" execute anonymous files](https://github.com/forcedotcom/salesforcedx-vscode/issues/441) (Summer '19)
 - [ ] 💪 [Apex Code Formatting](https://github.com/forcedotcom/salesforcedx-vscode/issues/95)
   - [ ] :octocat: [Apex Prettier](https://github.com/dangmai/prettier-plugin-apex) (Summer '19)
+- [ ] [Support for ApexDoc in Code completion](https://github.com/forcedotcom/salesforcedx-vscode/issues/733)
 
 ### Test & Debug
 
