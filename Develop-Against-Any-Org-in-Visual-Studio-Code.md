@@ -9,8 +9,6 @@ The latest release of the Salesforce Extensions for VS Code and the Salesforce C
 1. [Source Format](#source-format)
 1. [Bugs and Feedback](#bugs-and-feedback)
 
-> NOTE: The functionality discussed in this document is a preview and isn’t part of the “Services” under your master subscription agreement with Salesforce. Use this feature at your sole discretion, and make your purchase decisions only on the basis of generally available products and features. Salesforce doesn’t guarantee general availability of this feature within any particular time frame or at all, and we can discontinue it at any time. This feature is for evaluation purposes only, not for production use. It’s offered as is and isn’t supported, and Salesforce has no liability for any harm or damage arising out of or in connection with it. All restrictions, Salesforce reservation of rights, obligations concerning the Services, and terms for related Non-Salesforce Applications and Content apply equally to your use of this feature. You can provide feedback and suggestions by [opening Github Issues](https://github.com/forcedotcom/salesforcedx-vscode/issues/new/choose).
-
 ## Getting Started
 
 First, Open VS Code and create a project. To create a project with a manifest run the command `SFDX: Create Project with Manifest`.
