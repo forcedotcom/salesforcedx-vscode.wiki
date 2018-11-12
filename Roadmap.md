@@ -51,12 +51,12 @@ Legend of annotations:
 
 ### Productivity
 
-- Org Management
+- [ ] Org Management
   - [ ] [Org Picker UI](https://github.com/forcedotcom/salesforcedx-vscode/issues/623) (Spring '19)
   - [ ] [Delete & Clean Scratch Orgs](https://github.com/forcedotcom/salesforcedx-vscode/issues/624) (Spring '19)
   - [ ] [Switch Orgs when Switching Branches](https://github.com/forcedotcom/salesforcedx-vscode/issues/689) (Summer '19)
 - [ ] [Adopt Prettier as Default Formatter for Salesforce Delopment](https://github.com/forcedotcom/salesforcedx-vscode/issues/707) (Spring '19)
-- Commands & Templating
+- [ ] Commands & Templating
   - [ ] [Improved Project Create Process](https://github.com/forcedotcom/salesforcedx-vscode/issues/705) (Summer '19)
   - [ ] [Create Static Resources Command](https://github.com/forcedotcom/salesforcedx-vscode/issues/471) (Summer '19)
 - [ ] SOQL Language Features & Tools
