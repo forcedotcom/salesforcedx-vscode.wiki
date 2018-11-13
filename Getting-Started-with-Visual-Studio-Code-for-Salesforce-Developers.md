@@ -1,5 +1,3 @@
-# Getting Started with Visual Studio Code for Salesforce Developers
-
 This guide helps Salesforce developers who are new to Visual Studio Code go from zero to a deployed app using the Salesforce Extensions for Visual Studio Code.
 
 > NOTE: This tutorial is a work in progress. More sections will be added.
