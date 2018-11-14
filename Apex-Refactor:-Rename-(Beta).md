@@ -13,6 +13,7 @@ Before you can use the features discussed in this article you'll need to install
 Next, you need to enable the feature in VS Code. Open your user and workspace settings, use the following VS Code menu command:
 
 On Windows/Linux - **File > Preferences > Settings**
+
 On macOS - **Code > Preferences > Settings**
 
 Set the following setting in your user settings.
