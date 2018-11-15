@@ -1,4 +1,4 @@
-# YES
+![yes](images/yes.png)
 
 If you want more details...
 
