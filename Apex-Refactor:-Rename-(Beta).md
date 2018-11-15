@@ -1,4 +1,4 @@
-The latest release of the Salesforce Extensions for VSCode added a beta for Apex rename functionality. This release is limited in functionality as it is a beta and we suggest you only use it to evaluate features and provide us with [feedback](#bugs-and-feedback) - it is not recommended to use in your day to day work yet.
+Salesforce Extensions for VS Code v44.7.0 and later includes a beta version of rename functionality for some Apex symbols. This beta release is limited in functionality and we suggest that you only use it to evaluate features and to provide us with [feedback](#bugs-and-feedback). We don’t recommended that you use in your day-to-day work yet.
 
 ![Demo](images/apex-rename-demo.gif)
 
@@ -8,21 +8,21 @@ The latest release of the Salesforce Extensions for VSCode added a beta for Apex
 1. [Bugs and Feedback](#bugs-and-feedback)
 
 ## Preview Setup
-Before you can use the features discussed in this article you'll need to install version v44.7.0 or higher of the Salesforce Extensions for VSCode.
+Before you can use the feature discussed in this article you’ll need to install version v44.7.0 or later of Salesforce Extensions for VS Code.
 
-Next, you need to enable the feature in VS Code. Open your user and workspace settings, use the following VS Code menu command:
+Next, you need to enable the feature in VS Code. Open your user and workspace settings, then use the following VS Code menu command:
 
-On Windows/Linux - **File > Preferences > Settings**
+On Windows or Linux: **File** > **Preferences** > **Settings**
 
-On macOS - **Code > Preferences > Settings**
+On macOS: **Code** > **Preferences** > **Settings**
 
-Set the following setting in your user settings.
+Set the following value in your user or workspace settings:
 ```
 "salesforcedx-vscode-apex.enable-rename": true
 ```
 
 ## Getting Started
-Apex Refactor Rename is limited to renaming Apex fields, properties, local variables and methods. Open any Apex Class or Apex Trigger, select the code you want to rename & right-click to open the options menu. You should now see `Rename Symbol` option.
+Apex Refactor: Rename is limited to renaming Apex fields, properties, local variables, and methods. Open any Apex class or trigger, select the code you want to rename, and right-click to open the options menu. You should now see the `Rename Symbol` option.
 
-## Bugs and Feeback
-To report issues with these features or for anything else related to the Salesforce Extensions for VS Code, open a [bug on GitHub](https://github.com/forcedotcom/salesforcedx-vscode/issues/new?template=Bug_report.md). If you would like to suggest a feature, create a [feature request on Github](https://github.com/forcedotcom/salesforcedx-vscode/issues/new?template=Feature_request.md).
+## Bugs and Feedback
+To report issues with this feature (or with anything else related to Salesforce Extensions for VS Code), open a [bug on GitHub](https://github.com/forcedotcom/salesforcedx-vscode/issues/new?template=Bug_report.md). If you would like to suggest a feature, create a [feature request on Github](https://github.com/forcedotcom/salesforcedx-vscode/issues/new?template=Feature_request.md).
