@@ -72,6 +72,8 @@ The `packageDirectories` file tells VS Code and the Salesforce CLI where metadat
 ]
 ```
 
+## Part 3: Working with Source
+
 ### Authorize an Org
 
 Now that you have your project setup you need to authorize an org to work against. Depending on if you are working with. You can authorize any type of org with the Visual Studio Code extensions.
