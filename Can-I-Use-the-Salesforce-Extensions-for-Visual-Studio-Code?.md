@@ -46,3 +46,7 @@ Yes
 
 ### Can I use the Salesforce Extensions for Visual Studio Code with Scratch Orgs?
 Yes
+
+----
+
+Short Link: http://bit.ly/caniusevscode
