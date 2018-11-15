@@ -1,7 +1,5 @@
 This guide helps Salesforce developers who are new to Visual Studio Code go from zero to a deployed app using the Salesforce Extensions for Visual Studio Code.
 
-> NOTE: This tutorial is a work in progress. More sections will be added.
-
 ## Part 1: System Setup
 
 Before you get started you need to install the required software on your machine.
@@ -132,3 +130,5 @@ The behaviour is such that the operation will occur on any metadata below the pa
 
 Scratch orgs support a feature called source tracking. This means that VS Code will only push and pull metadata to or from and or if there are changes. You don't need to run deploy or retrieve operations on individual files or folders or even use a `package.xml` file. Just run two commands `SFDX: Pull Source from Org` and `SFDX: Push Source to Org` and any changed metadata files will be pulled or pushed.
 
+## Part 4: Deploying to Production
+You should not deploy your code to production directly from Visual Studio Code. The deploy and retrieve commands do not support transactional operations. This means that a deployment can fail in a partial state. Deployments should be done using [packaging](https://developer.salesforce.com/docs/atlas.en-us.sfdx_dev.meta/sfdx_dev/sfdx_dev_dev2gp.htm) or by [converting your source](https://developer.salesforce.com/docs/atlas.en-us.sfdx_cli_reference.meta/sfdx_cli_reference/cli_reference_force_source.htm#cli_reference_convert) into metadata format and using the [metadata deploy command](https://developer.salesforce.com/docs/atlas.en-us.sfdx_cli_reference.meta/sfdx_cli_reference/cli_reference_force_mdapi.htm#cli_reference_deploy).
