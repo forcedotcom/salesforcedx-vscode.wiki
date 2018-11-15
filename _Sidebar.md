@@ -3,6 +3,7 @@
 * [Release Notes](Release-Notes)
 
 **Documentation**
+* [Getting Started](Getting-Started-with-Visual-Studio-Code-for-Salesforce-Developers)
 * [Develop with any Org](Develop-Against-Any-Org-in-Visual-Studio-Code)
 * [Migration Guides](Migration-Guides)
 * [Telemetry](Telemetry)
