@@ -1,4 +1,6 @@
-Salesforce Extensions for VS Code v44.7.0 and later includes a beta version of rename functionality for some Apex symbols. This beta release is limited in functionality and we suggest that you only use it to evaluate features and to provide us with [feedback](#bugs-and-feedback). We don’t recommended that you use in your day-to-day work yet.
+Salesforce Extensions for VS Code v44.7.0 and later includes a beta version of rename functionality for some Apex symbols. This beta release is limited in functionality and we suggest that you only use it to evaluate features and to provide us with [feedback](#bugs-and-feedback).
+
+> NOTICE: This feature is in beta and there could be bugs. If you are not using source control or are not comfortable reverting changes made by this features, we recommend you do not use this on production code. Also, take care to verify that the changes are correct before publishing/committing code. Please report any [issues on GitHub](https://github.com/forcedotcom/salesforcedx-vscode/issues/new?template=Bug_report.md).
 
 ![Demo](images/apex-rename-demo.gif)
 
