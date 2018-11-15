@@ -15,34 +15,34 @@ So, what does that mean for your use of Visual Studio Code? It means that **NO M
 ## FAQ
 
 ### Can I use the Salesforce Extensions for Visual Studio Code with Scratch Orgs?
-**Yes**
+Yes
 
 ### Can I use the Salesforce Extensions for Visual Studio Code with Sandbox Orgs?
-**Yes**
+Yes
 
 ### Can I use the Salesforce Extensions for Visual Studio Code with Developer Edition Orgs?
-**Yes**
+Yes
 
 ### Can I use the Salesforce Extensions for Visual Studio Code with Trailhead Orgs?
-**Yes**
+Yes
 
 ### Can I use the Salesforce Extensions for Visual Studio Code if I am an ISV?
-**Yes**
+Yes
 
 ### Can I use the Salesforce Extensions for Visual Studio Code if I ship my code as packages?
-**Yes**
+Yes
 
 ### Can I use the Salesforce Extensions for Visual Studio Code if I want to save metadata right to the org?
-**Yes**
+Yes
 
 ### Can I use the Salesforce Extensions for Visual Studio Code as a replacement for MavensMate?
-**Yes**
+Yes
 
 ### Can I use the Salesforce Extensions for Visual Studio Code as a replacement for Force.com IDE?
-**Yes**
+Yes
 
 ### Can I use the Salesforce Extensions for Visual Studio Code as a replacement for Illuminated Cloud 2?
-**Yes**
+Yes
 
 ### Can I use the Salesforce Extensions for Visual Studio Code with Scratch Orgs?
-**Yes**
+Yes
