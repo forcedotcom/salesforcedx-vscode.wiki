@@ -44,7 +44,13 @@ Yes
 ### Can I use the Salesforce Extensions for Visual Studio Code as a replacement for Illuminated Cloud 2?
 Yes
 
-### Can I use the Salesforce Extensions for Visual Studio Code with Scratch Orgs?
+### Can I use the Salesforce Extensions for Visual Studio Code on Linux?
+Yes
+
+### Can I use the Salesforce Extensions for Visual Studio Code on Mac?
+Yes
+
+### Can I use the Salesforce Extensions for Visual Studio Code on Windows?
 Yes
 
 ----
