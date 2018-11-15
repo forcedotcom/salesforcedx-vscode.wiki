@@ -1,6 +1,6 @@
 The latest release of the Salesforce Extensions for VSCode added a beta for Apex rename functionality. This release is limited in functionality as it is a beta and we suggest you only use it to evaluate features and provide us with [feedback](#bugs-and-feedback) - it is not recommended to use in your day to day work yet.
 
-[gif]
+![Demo](images/apex-rename-demo.gif)
 
 ### Table of Contents
 1. [Preview Setup](#preview-setup)
