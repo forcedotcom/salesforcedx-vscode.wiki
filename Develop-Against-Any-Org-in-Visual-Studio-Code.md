@@ -4,7 +4,6 @@ The latest release of the Salesforce Extensions for VS Code and the Salesforce C
 
 ### Table of Contents
 
-1. [Preview Setup](#preview-setup)
 1. [Getting Started](#getting-started)
 1. [Source Format](#source-format)
 1. [Bugs and Feedback](#bugs-and-feedback)
