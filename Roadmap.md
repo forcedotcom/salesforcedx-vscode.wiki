@@ -48,6 +48,7 @@ Legend of annotations:
   - [ ] 🚀 [General Availibility](https://github.com/forcedotcom/salesforcedx-vscode/milestone/5) (Spring '19)
   - [ ] [Manifest Editor](https://github.com/forcedotcom/salesforcedx-vscode/issues/688) (Summer '19)
 - [ ] [Deployment Speed]()
+- [x] [Deploy on Save](https://github.com/forcedotcom/salesforcedx-vscode/issues/577)
 
 ### Productivity
 
