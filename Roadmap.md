@@ -68,7 +68,7 @@ Legend of annotations:
 
 - [x] [Apex Code Folding Regions](https://github.com/forcedotcom/salesforcedx-vscode/issues/508)
 - [ ] 🚀 Apex Code Refactoring (Spring '19)
-  - [ ] Rename symbol
+  - [x] [Rename symbol](https://github.com/forcedotcom/salesforcedx-vscode/wiki/Apex-Refactor:-Rename-(Beta))
   - [ ] Extract Variable/Constant
   - [ ] Extract Method
   - [ ] Declare Missing Methods
