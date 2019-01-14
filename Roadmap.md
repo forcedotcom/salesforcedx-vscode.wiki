@@ -46,14 +46,15 @@ Legend of annotations:
 - [ ] 🚀 [Develop Against any Org](Develop-Against-Any-Org-in-Visual-Studio-Code)
   - [x] Preview Release
   - [ ] 🚀 [General Availibility](https://github.com/forcedotcom/salesforcedx-vscode/milestone/5) (Spring '19)
-  - [ ] [Manifest Editor](https://github.com/forcedotcom/salesforcedx-vscode/issues/688) (Summer '19)
+  - [ ] [Detect conflicts on deploy](https://github.com/forcedotcom/salesforcedx-vscode/issues/633#issuecomment-454090714) (Spring '19)
+  - [ ] [Org Browser & Working Sets](https://github.com/forcedotcom/salesforcedx-vscode/issues/862) (Spring '19)
 - [ ] [Deployment Speed]()
 - [x] [Deploy on Save](https://github.com/forcedotcom/salesforcedx-vscode/issues/577)
 
 ### Productivity
 
 - [ ] Org Management
-  - [ ] [Org Picker UI](https://github.com/forcedotcom/salesforcedx-vscode/issues/623) (Spring '19)
+  - [x] [Org Picker UI](https://github.com/forcedotcom/salesforcedx-vscode/issues/623) (Spring '19)
   - [ ] [Delete & Clean Scratch Orgs](https://github.com/forcedotcom/salesforcedx-vscode/issues/624) (Spring '19)
   - [ ] [Switch Orgs when Switching Branches](https://github.com/forcedotcom/salesforcedx-vscode/issues/689) (Summer '19)
 - [ ] [Adopt Prettier as Default Formatter for Salesforce Delopment](https://github.com/forcedotcom/salesforcedx-vscode/issues/707) (Spring '19)
