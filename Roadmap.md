@@ -54,7 +54,7 @@ Legend of annotations:
 ### Productivity
 
 - [ ] Org Management
-  - [x] [Org Picker UI](https://github.com/forcedotcom/salesforcedx-vscode/issues/623) (Spring '19)
+  - [x] [Org Picker UI](https://github.com/forcedotcom/salesforcedx-vscode/issues/623)
   - [ ] [Delete & Clean Scratch Orgs](https://github.com/forcedotcom/salesforcedx-vscode/issues/624) (Spring '19)
   - [ ] [Switch Orgs when Switching Branches](https://github.com/forcedotcom/salesforcedx-vscode/issues/689) (Summer '19)
 - [ ] [Adopt Prettier as Default Formatter for Salesforce Delopment](https://github.com/forcedotcom/salesforcedx-vscode/issues/707) (Spring '19)
