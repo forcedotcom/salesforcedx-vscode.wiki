@@ -42,12 +42,12 @@ Legend of annotations:
   - [x] Basic Analytics
   - [x] Extention Feature Usage
 - [x] :octocat: [Include force:source:deploy errors in problem view](https://github.com/forcedotcom/salesforcedx-vscode/issues/588)
-- [ ] [Support Versions of Java >8](https://github.com/forcedotcom/salesforcedx-vscode/issues/398) (Spring '19)
+- [ ] [Support Versions of Java >8](https://github.com/forcedotcom/salesforcedx-vscode/issues/398) (Summer '19)
 - [ ] 🚀 [Develop Against any Org](Develop-Against-Any-Org-in-Visual-Studio-Code)
   - [x] Preview Release
-  - [ ] 🚀 [General Availibility](https://github.com/forcedotcom/salesforcedx-vscode/milestone/5) (Spring '19)
-  - [ ] [Detect conflicts on deploy](https://github.com/forcedotcom/salesforcedx-vscode/issues/633#issuecomment-454090714) (Spring '19)
-  - [ ] [Org Browser & Working Sets](https://github.com/forcedotcom/salesforcedx-vscode/issues/862) (Spring '19)
+  - [ ] 🚀 [General Availibility](https://github.com/forcedotcom/salesforcedx-vscode/milestone/5) (Summer '19)
+  - [ ] [Detect conflicts on deploy](https://github.com/forcedotcom/salesforcedx-vscode/issues/633#issuecomment-454090714) (Summer '19)
+  - [ ] [Org Browser & Working Sets](https://github.com/forcedotcom/salesforcedx-vscode/issues/862) (Summer '19)
 - [ ] [Deployment Speed]()
 - [x] [Deploy on Save](https://github.com/forcedotcom/salesforcedx-vscode/issues/577)
 
@@ -55,30 +55,30 @@ Legend of annotations:
 
 - [ ] Org Management
   - [x] [Org Picker UI](https://github.com/forcedotcom/salesforcedx-vscode/issues/623)
-  - [ ] [Delete & Clean Scratch Orgs](https://github.com/forcedotcom/salesforcedx-vscode/issues/624) (Spring '19)
-  - [ ] [Switch Orgs when Switching Branches](https://github.com/forcedotcom/salesforcedx-vscode/issues/689) (Summer '19)
+  - [ ] [Delete & Clean Scratch Orgs](https://github.com/forcedotcom/salesforcedx-vscode/issues/624)
+  - [ ] [Switch Orgs when Switching Branches](https://github.com/forcedotcom/salesforcedx-vscode/issues/689)
 - [ ] [Adopt Prettier as Default Formatter for Salesforce Delopment](https://github.com/forcedotcom/salesforcedx-vscode/issues/707) (Spring '19)
 - [ ] [Project Create & Template Experience](https://github.com/forcedotcom/salesforcedx-vscode/issues/851)
-  - [ ] [Improved Project Create Process](https://github.com/forcedotcom/salesforcedx-vscode/issues/705) (Summer '19)
-  - [ ] [Create Static Resources Command](https://github.com/forcedotcom/salesforcedx-vscode/issues/471) (Summer '19)
+  - [ ] [Improved Project Create Process](https://github.com/forcedotcom/salesforcedx-vscode/issues/705)
+  - [ ] [Create Static Resources Command](https://github.com/forcedotcom/salesforcedx-vscode/issues/471)
 - [ ] SOQL Language Features & Tools
-  - [ ] [SOQL Grammar & Language Server](https://github.com/forcedotcom/salesforcedx-vscode/issues/626) (Summer '19)
-  - [ ] [SOQL Query Results View](https://github.com/forcedotcom/salesforcedx-vscode/issues/627) (Summer '19)
-  - [ ] [SOQL Query Builder](#) (Winter '20)
+  - [ ] [SOQL Grammar & Language Server](https://github.com/forcedotcom/salesforcedx-vscode/issues/626)
+  - [ ] [SOQL Query Results View](https://github.com/forcedotcom/salesforcedx-vscode/issues/627)
+  - [ ] [SOQL Query Builder](#)
 
 ### Code
 
 - [x] [Apex Code Folding Regions](https://github.com/forcedotcom/salesforcedx-vscode/issues/508)
-- [ ] 🚀 Apex Code Refactoring (Spring '19)
+- [ ] 🚀 Apex Code Refactoring
   - [x] [Rename symbol](https://github.com/forcedotcom/salesforcedx-vscode/wiki/Apex-Refactor:-Rename-(Beta))
   - [ ] Extract Variable/Constant
   - [ ] Extract Method
   - [ ] Declare Missing Methods
 - [ ] 🚀 Improved Aura Language Support (Spring '19)
-- [ ] [Apex Code Completion Improvements](https://github.com/forcedotcom/salesforcedx-vscode/issues/575) (Summer '19)
-- [ ] [Improved Apex Language Support for ".apex" execute anonymous files](https://github.com/forcedotcom/salesforcedx-vscode/issues/441) (Summer '19)
+- [ ] [Apex Code Completion Improvements](https://github.com/forcedotcom/salesforcedx-vscode/issues/575)
+- [ ] [Improved Apex Language Support for ".apex" execute anonymous files](https://github.com/forcedotcom/salesforcedx-vscode/issues/441)
 - [ ] 💪 [Apex Code Formatting](https://github.com/forcedotcom/salesforcedx-vscode/issues/95)
-  - [ ] :octocat: [Apex Prettier](https://github.com/dangmai/prettier-plugin-apex) (Summer '19)
+  - [ ] :octocat: [Apex Prettier](https://github.com/dangmai/prettier-plugin-apex)
 - [ ] [Support for ApexDoc in Code completion](https://github.com/forcedotcom/salesforcedx-vscode/issues/733)
 
 ### Test & Debug
@@ -87,8 +87,8 @@ Legend of annotations:
 - [x] [Replay Debugger](https://github.com/forcedotcom/salesforcedx-vscode/blob/master/packages/salesforcedx-vscode-apex-replay-debugger/README.md#apex-replay-debugger-for-visual-studio-code-beta)
   - [x] Preview Release
   - [x] General Availibility
-  - [ ] [Replay Debugger: Debug Tests](https://github.com/forcedotcom/salesforcedx-vscode/issues/625) (Spring '19)
-- [ ] [Code Coverage Reporting & UI](https://github.com/forcedotcom/salesforcedx-vscode/issues/629) (Spring '19)
+  - [ ] [Replay Debugger: Debug Tests](https://github.com/forcedotcom/salesforcedx-vscode/issues/625)
+- [ ] [Code Coverage Reporting & UI](https://github.com/forcedotcom/salesforcedx-vscode/issues/629)
 
 ### Documentation
 
