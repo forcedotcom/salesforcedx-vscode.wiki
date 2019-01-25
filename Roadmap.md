@@ -50,6 +50,7 @@ Legend of annotations:
   - [ ] [Org Browser & Working Sets](https://github.com/forcedotcom/salesforcedx-vscode/issues/862) (Summer '19)
 - [ ] [Deployment Speed]()
 - [x] [Deploy on Save](https://github.com/forcedotcom/salesforcedx-vscode/issues/577)
+- [ ] [System Check](https://github.com/forcedotcom/salesforcedx-vscode/issues/902)
 
 ### Productivity
 
