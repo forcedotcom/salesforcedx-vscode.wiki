@@ -59,6 +59,7 @@ Legend of annotations:
   - [ ] [Switch Orgs when Switching Branches](https://github.com/forcedotcom/salesforcedx-vscode/issues/689)
 - [ ] [Adopt Prettier as Default Formatter for Salesforce Delopment](https://github.com/forcedotcom/salesforcedx-vscode/issues/707) (Spring '19)
 - [ ] [Project Create & Template Experience](https://github.com/forcedotcom/salesforcedx-vscode/issues/851)
+  - [ ] [Unified Create From Template Command](https://github.com/forcedotcom/salesforcedx-vscode/issues/901)
   - [ ] [Improved Project Create Process](https://github.com/forcedotcom/salesforcedx-vscode/issues/705)
   - [ ] [Create Static Resources Command](https://github.com/forcedotcom/salesforcedx-vscode/issues/471)
 - [ ] SOQL Language Features & Tools
