@@ -20,6 +20,7 @@ Create a new text file called `info.txt` and include the output of the following
 code -S
 code --list-extensions --show-versions
 sfdx -v
+sfdx plugins —core
 ```
 
 ## Other Information
