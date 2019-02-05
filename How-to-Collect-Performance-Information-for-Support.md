@@ -2,7 +2,7 @@ This article will explain the best way to collect and provide information to Sal
 
 ## Capture Logs
 
-Any time VS Code runs an `sfdx` command the output will be written to the output window. If you do not see the output window, open it throught the **View** menu by selecting **Output**.
+Any time VS Code runs an `sfdx` command the output will be written to the output window. If you do not see the output window, open it through the **View** menu by selecting **Output**.
 
 All commands written to the output window will have timestamps for each entry.
 
@@ -25,9 +25,10 @@ sfdx plugins --core
 
 ## Other Information
 
-In addition to the logs and system information we will also need the following.
+In addition to the logs and system information, we will also need the following.
 
 - Org ID that you were running the command against
+- Org ID of the Dev Hub if you were working against a scratch org.
 - Date and Time of the incident
 
 ## Sharing Information with Salesforce
