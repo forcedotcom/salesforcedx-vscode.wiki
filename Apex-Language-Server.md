@@ -1,1 +1,1 @@
-Page moved to [documentation site](https://forcedotcom.github.io/salesforcedx-vscode/articles/apex/language-server)
+# Page moved to [documentation site](https://forcedotcom.github.io/salesforcedx-vscode/articles/apex/language-server)
