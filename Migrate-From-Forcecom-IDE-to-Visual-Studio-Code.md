@@ -1,1 +1,1 @@
-# Page moved to (documentation site](https://forcedotcom.github.io/salesforcedx-vscode/articles/getting-started/migrate-from-forcecom-ide
+# Page moved to [documentation site](https://forcedotcom.github.io/salesforcedx-vscode/articles/getting-started/migrate-from-forcecom-ide)
