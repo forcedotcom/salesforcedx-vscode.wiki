@@ -3,14 +3,13 @@
 * [Release Notes](Release-Notes)
 
 **Documentation**
-* [Getting Started](Getting-Started-with-Visual-Studio-Code-for-Salesforce-Developers)
-* [Develop with any Org](Develop-Against-Any-Org-in-Visual-Studio-Code)
-* [Migration Guides](Migration-Guides)
-* [Telemetry](Telemetry)
-* [Tips & Tricks](Tips-and-Tricks)
-* [Troubleshooting](Troubleshooting)
-* [Source Format](Source-Format)
-* [Recommended Extensions](Recommended-Extensions)
+* [Getting Started](https://forcedotcom.github.io/salesforcedx-vscode/articles/getting-started/install)
+* [User Guides](https://forcedotcom.github.io/salesforcedx-vscode/articles/user-guide/org-development-model)
+* [Apex](https://forcedotcom.github.io/salesforcedx-vscode/articles/apex/writing)
+* [Frameworks](https://forcedotcom.github.io/salesforcedx-vscode/articles/frameworks/aura)
+* [FAQ](https://forcedotcom.github.io/salesforcedx-vscode/articles/faq/general)
+* [Troubleshooting](https://forcedotcom.github.io/salesforcedx-vscode/articles/troubleshooting)
+* [Bugs & Feedback](https://forcedotcom.github.io/salesforcedx-vscode/articles/bugs-and-feedback)
 
 **Contributing**
 * [How to Contribute](https://github.com/forcedotcom/salesforcedx-vscode/blob/develop/CONTRIBUTING.md)
