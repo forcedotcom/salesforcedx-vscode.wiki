@@ -36,8 +36,8 @@ Legend of annotations:
 - [ ] 🚀 [Develop Against any Org](Develop-Against-Any-Org-in-Visual-Studio-Code)
   - [x] Preview Release
   - [ ] 🚀 [General Availibility](https://github.com/forcedotcom/salesforcedx-vscode/milestone/5)
-  - [ ] [Detect conflicts on deploy](https://github.com/forcedotcom/salesforcedx-vscode/issues/633#issuecomment-454090714) (Summer '19)
-  - [ ] :rocket: [Org Browser & Working Sets](https://github.com/forcedotcom/salesforcedx-vscode/issues/862) (Summer '19)
+  - [ ] [Detect conflicts on deploy](https://github.com/forcedotcom/salesforcedx-vscode/issues/633#issuecomment-454090714)
+  - [ ] :rocket: [Org Browser & Working Sets](https://github.com/forcedotcom/salesforcedx-vscode/issues/862)
 - [ ] :rocket: [Deployment Speed]()
 - [x] [Deploy on Save](https://github.com/forcedotcom/salesforcedx-vscode/issues/577)
 - [ ] [System Environment Check](https://github.com/forcedotcom/salesforcedx-vscode/issues/902)
@@ -66,7 +66,7 @@ Legend of annotations:
   - [ ] Extract Variable/Constant
   - [ ] Extract Method
   - [ ] Declare Missing Methods
-- [ ] 🚀 Improved Aura Language Support (Spring '19)
+- [ ] 🚀 Improved Aura Language Support
 - [ ] [Apex Code Completion Improvements](https://github.com/forcedotcom/salesforcedx-vscode/issues/575)
 - [ ] [Improved Apex Language Support for ".apex" execute anonymous files](https://github.com/forcedotcom/salesforcedx-vscode/issues/441)
 - [ ] 💪 [Apex Code Formatting](https://github.com/forcedotcom/salesforcedx-vscode/issues/95)
