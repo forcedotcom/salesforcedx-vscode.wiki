@@ -85,6 +85,6 @@ Legend of annotations:
 
 ### Documentation
 
-- [x] [Migrating from Force.com IDE to VS Code](Migrate-From-Forcecom-IDE-to-Visual-Studio-Code)
-- [x] Migrating from Mavens Mate to VS Code
-- [x] Getting Started Tutorial
+- [x] [Migrating from Force.com IDE to VS Code](https://forcedotcom.github.io/salesforcedx-vscode/articles/getting-started/migrate-from-forcecom-ide)
+- [ ] Migrating from Mavens Mate to VS Code
+- [x] Getting Started Tutorial(https://forcedotcom.github.io/salesforcedx-vscode/articles/getting-started/first-project)
