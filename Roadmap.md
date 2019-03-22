@@ -66,7 +66,8 @@ Legend of annotations:
   - [ ] Extract Variable/Constant
   - [ ] Extract Method
   - [ ] Declare Missing Methods
-- [ ] 🚀 Improved Aura Language Support
+- [ ] 🚀 Improved Aura Language Support(https://github.com/forcedotcom/salesforcedx-vscode/pull/1160)
+- [x] Lightning Web Components Extenstion
 - [ ] [Apex Code Completion Improvements](https://github.com/forcedotcom/salesforcedx-vscode/issues/575)
 - [ ] [Improved Apex Language Support for ".apex" execute anonymous files](https://github.com/forcedotcom/salesforcedx-vscode/issues/441)
 - [ ] 💪 [Apex Code Formatting](https://github.com/forcedotcom/salesforcedx-vscode/issues/95)
