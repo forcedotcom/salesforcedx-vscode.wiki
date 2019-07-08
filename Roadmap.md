@@ -32,11 +32,11 @@ Legend of annotations:
   - [x] Basic Analytics
   - [x] Extention Feature Usage
 - [x] :octocat: [Include force:source:deploy errors in problem view](https://github.com/forcedotcom/salesforcedx-vscode/issues/588)
-- [ ] :rocket: [Support Versions of Java >8](https://github.com/forcedotcom/salesforcedx-vscode/issues/398)
+- [x] [Support Versions of Java >8](https://forcedotcom.github.io/salesforcedx-vscode/articles/getting-started/install)
 - [ ] 🚀 [Develop Against any Org](Develop-Against-Any-Org-in-Visual-Studio-Code)
   - [x] Preview Release
-  - [ ] 🚀 [General Availibility](https://github.com/forcedotcom/salesforcedx-vscode/milestone/5)
-  - [ ] [Detect conflicts on deploy](https://github.com/forcedotcom/salesforcedx-vscode/issues/633#issuecomment-454090714)
+  - [ ] 🚀 General Availibility
+  - [ ] 🚀 [Detect conflicts on deploy](https://github.com/forcedotcom/salesforcedx-vscode/issues/633#issuecomment-454090714)
   - [ ] :rocket: [Org Browser & Working Sets](https://github.com/forcedotcom/salesforcedx-vscode/issues/862)
 - [ ] :rocket: [Deployment Speed]()
 - [x] [Deploy on Save](https://github.com/forcedotcom/salesforcedx-vscode/issues/577)
@@ -58,18 +58,19 @@ Legend of annotations:
   - [ ] [SOQL Query Results View](https://github.com/forcedotcom/salesforcedx-vscode/issues/627)
   - [ ] [SOQL Query Builder](#)
 - [x] Show deploy errors in problems view for Deploy/Push
+- [ ] 🚀 LWC Local Development
 
 ### Code
 
 - [x] [Apex Code Folding Regions](https://github.com/forcedotcom/salesforcedx-vscode/issues/508)
-- [ ] 🚀 Apex Code Refactoring
-  - [x] [Rename symbol](https://github.com/forcedotcom/salesforcedx-vscode/wiki/Apex-Refactor:-Rename-(Beta))
-  - [ ] Extract Variable/Constant
-  - [ ] Extract Method
-  - [ ] Declare Missing Methods
-- [ ] 🚀 [Improved Aura Language Support](https://github.com/forcedotcom/salesforcedx-vscode/pull/1160)
+- [x] Apex Code Refactoring (https://forcedotcom.github.io/salesforcedx-vscode/articles/apex/refactoring)
+  - [x] Rename symbol
+  - [x] Extract Variable/Constant
+  - [x] Extract Method
+  - [x] Declare Missing Methods
+- [x] Improved Aura Language Support
 - [x] [Lightning Web Components Extenstion](https://forcedotcom.github.io/salesforcedx-vscode/articles/frameworks/lwc)
-- [ ] [Apex Code Completion Improvements](https://github.com/forcedotcom/salesforcedx-vscode/issues/575)
+- [ ] 🚀 [Apex Code Completion Improvements](https://github.com/forcedotcom/salesforcedx-vscode/issues/575)
 - [ ] [Improved Apex Language Support for ".apex" execute anonymous files](https://github.com/forcedotcom/salesforcedx-vscode/issues/441)
 - [ ] 💪 [Apex Code Formatting](https://github.com/forcedotcom/salesforcedx-vscode/issues/95)
   - [ ] :octocat: [Apex Prettier](https://github.com/dangmai/prettier-plugin-apex)
