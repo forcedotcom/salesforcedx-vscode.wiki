@@ -48,7 +48,7 @@ Legend of annotations:
   - [x] [Org Picker UI](https://github.com/forcedotcom/salesforcedx-vscode/issues/623)
   - [ ] [Delete & Clean Scratch Orgs](https://github.com/forcedotcom/salesforcedx-vscode/issues/624)
   - [ ] [Switch Orgs when Switching Branches](https://github.com/forcedotcom/salesforcedx-vscode/issues/689)
-- [ ] :rocket: [Adopt Prettier as Default Formatter for Salesforce Delopment](https://github.com/forcedotcom/salesforcedx-vscode/issues/707)
+- [x] Adopt Prettier as Default Formatter for Salesforce Delopment
 - [ ] [Project Create & Template Experience](https://github.com/forcedotcom/salesforcedx-vscode/issues/851)
   - [ ] [Unified Create From Template Command](https://github.com/forcedotcom/salesforcedx-vscode/issues/901)
   - [ ] [Improved Project Create Process](https://github.com/forcedotcom/salesforcedx-vscode/issues/705)
