@@ -1,6 +1,6 @@
 # Salesforce Extensions for VS Code Roadmap
 
-Our aim with the Salesforce Extensions for Visual Studio Code is to quickly respond to feedback and release new features often. We want to be as transparent as possible with our priorities and our roadmap. This document will constantly evolve to reflect a best effort one year roadmap.
+Our aim with the Salesforce Extensions for Visual Studio Code is to quickly respond to feedback and release new features often. We want to be as transparent as possible with our priorities and our roadmap. This document will constantly evolve to reflect a best effort one-year roadmap.
 
 > NOTICE: The information presented here is subject to change. [Forward Looking Statement](https://investor.salesforce.com/about-us/investor/forward-looking-statements/)
 
@@ -33,10 +33,10 @@ Legend of annotations:
   - [x] Extention Feature Usage
 - [x] :octocat: [Include force:source:deploy errors in problem view](https://github.com/forcedotcom/salesforcedx-vscode/issues/588)
 - [x] [Support Versions of Java >8](https://forcedotcom.github.io/salesforcedx-vscode/articles/getting-started/install)
-- [ ] 🚀 [Develop Against any Org](Develop-Against-Any-Org-in-Visual-Studio-Code)
+- [ ] :rocket: [Develop Against any Org](Develop-Against-Any-Org-in-Visual-Studio-Code)
   - [x] Preview Release
-  - [ ] 🚀 General Availibility
-  - [ ] 🚀 [Detect conflicts on deploy](https://github.com/forcedotcom/salesforcedx-vscode/issues/633#issuecomment-454090714)
+  - [ ] :rocket: General Availibility
+  - [ ] :rocket: [Detect conflicts on deploy](https://github.com/forcedotcom/salesforcedx-vscode/issues/633#issuecomment-454090714)
   - [ ] :rocket: [Org Browser & Working Sets](https://github.com/forcedotcom/salesforcedx-vscode/issues/862)
 - [ ] :rocket: [Deployment Speed]()
 - [x] [Deploy on Save](https://github.com/forcedotcom/salesforcedx-vscode/issues/577)
@@ -58,7 +58,7 @@ Legend of annotations:
   - [ ] [SOQL Query Results View](https://github.com/forcedotcom/salesforcedx-vscode/issues/627)
   - [ ] [SOQL Query Builder](#)
 - [x] Show deploy errors in problems view for Deploy/Push
-- [ ] 🚀 LWC Local Development
+- [ ] :rocket: LWC Local Development
 
 ### Code
 
@@ -70,9 +70,9 @@ Legend of annotations:
   - [x] Declare Missing Methods
 - [x] Improved Aura Language Support
 - [x] [Lightning Web Components Extenstion](https://forcedotcom.github.io/salesforcedx-vscode/articles/frameworks/lwc)
-- [ ] 🚀 [Apex Code Completion Improvements](https://github.com/forcedotcom/salesforcedx-vscode/issues/575)
+- [ ] :rocket: [Apex Code Completion Improvements](https://github.com/forcedotcom/salesforcedx-vscode/issues/575)
 - [ ] [Improved Apex Language Support for ".apex" execute anonymous files](https://github.com/forcedotcom/salesforcedx-vscode/issues/441)
-- [ ] 💪 [Apex Code Formatting](https://github.com/forcedotcom/salesforcedx-vscode/issues/95)
+- [ ] :muscle: [Apex Code Formatting](https://github.com/forcedotcom/salesforcedx-vscode/issues/95)
   - [ ] :octocat: [Apex Prettier](https://github.com/dangmai/prettier-plugin-apex)
 - [x] [Support for ApexDoc in Code completion](https://github.com/forcedotcom/salesforcedx-vscode/issues/733)
 
