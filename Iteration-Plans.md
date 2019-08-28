@@ -1,4 +1,4 @@
-## September/October 2019
+### September/October 2019
 
 * [Iteration Plan]()
 * Endgame: TBD
