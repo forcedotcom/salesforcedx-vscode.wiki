@@ -1,6 +1,7 @@
 **Project Management**
 * [Roadmap](Roadmap)
 * [Release Notes](Release-Notes)
+* [Iteration Plans](Iteration-Plans)
 
 **Documentation**
 * [Getting Started](https://forcedotcom.github.io/salesforcedx-vscode/articles/getting-started/install)
