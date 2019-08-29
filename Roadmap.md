@@ -38,6 +38,7 @@ Legend of annotations:
   - [ ] :rocket: General Availibility
   - [ ] :rocket: [Detect conflicts on deploy](https://github.com/forcedotcom/salesforcedx-vscode/issues/633#issuecomment-454090714)
   - [ ] :rocket: [Org Browser & Working Sets](https://github.com/forcedotcom/salesforcedx-vscode/issues/862)
+    
 - [ ] :rocket: [Deployment Speed]()
 - [x] [Deploy on Save](https://github.com/forcedotcom/salesforcedx-vscode/issues/577)
 - [ ] [System Environment Check](https://github.com/forcedotcom/salesforcedx-vscode/issues/902)
@@ -54,7 +55,7 @@ Legend of annotations:
   - [ ] [Improved Project Create Process](https://github.com/forcedotcom/salesforcedx-vscode/issues/705)
   - [ ] [Create Static Resources Command](https://github.com/forcedotcom/salesforcedx-vscode/issues/471)
 - [ ] SOQL Language Features & Tools
-  - [ ] [SOQL Grammar & Language Server](https://github.com/forcedotcom/salesforcedx-vscode/issues/626)
+  - [ ] :rocket: [SOQL Grammar & Language Server](https://github.com/forcedotcom/salesforcedx-vscode/issues/626)
   - [ ] [SOQL Query Results View](https://github.com/forcedotcom/salesforcedx-vscode/issues/627)
   - [ ] [SOQL Query Builder](#)
 - [x] Show deploy errors in problems view for Deploy/Push
@@ -72,8 +73,8 @@ Legend of annotations:
 - [x] [Lightning Web Components Extenstion](https://forcedotcom.github.io/salesforcedx-vscode/articles/frameworks/lwc)
 - [ ] :rocket: [Apex Code Completion Improvements](https://github.com/forcedotcom/salesforcedx-vscode/issues/575)
 - [ ] [Improved Apex Language Support for ".apex" execute anonymous files](https://github.com/forcedotcom/salesforcedx-vscode/issues/441)
-- [ ] :muscle: [Apex Code Formatting](https://github.com/forcedotcom/salesforcedx-vscode/issues/95)
-  - [ ] :octocat: [Apex Prettier](https://github.com/dangmai/prettier-plugin-apex)
+- [x] [Apex Code Formatting](https://github.com/forcedotcom/salesforcedx-vscode/issues/95)
+  - [x] :octocat: [Apex Prettier](https://github.com/dangmai/prettier-plugin-apex)
 - [x] [Support for ApexDoc in Code completion](https://github.com/forcedotcom/salesforcedx-vscode/issues/733)
 
 ### Test & Debug
