@@ -38,7 +38,6 @@ Legend of annotations:
   - [ ] :rocket: General Availibility
   - [ ] :rocket: [Detect conflicts on deploy](https://github.com/forcedotcom/salesforcedx-vscode/issues/633#issuecomment-454090714)
   - [ ] :rocket: [Org Browser & Working Sets](https://github.com/forcedotcom/salesforcedx-vscode/issues/862)
-    
 - [ ] :rocket: [Deployment Speed]()
 - [x] [Deploy on Save](https://github.com/forcedotcom/salesforcedx-vscode/issues/577)
 - [ ] [System Environment Check](https://github.com/forcedotcom/salesforcedx-vscode/issues/902)
