@@ -32,15 +32,18 @@ Legend of annotations:
   - [x] Basic Analytics
   - [x] Extention Feature Usage
 - [x] :octocat: [Include force:source:deploy errors in problem view](https://github.com/forcedotcom/salesforcedx-vscode/issues/588)
-- [x] [Support Versions of Java >8](https://forcedotcom.github.io/salesforcedx-vscode/articles/getting-started/install)
+- [x] [Support Versions of Java >8](https://developer.salesforce.com/tools/vscode/articles/getting-started/install)
 - [ ] :rocket: [Develop Against any Org](Develop-Against-Any-Org-in-Visual-Studio-Code)
   - [x] Preview Release
   - [ ] :rocket: General Availibility
   - [ ] :rocket: [Detect conflicts on deploy](https://github.com/forcedotcom/salesforcedx-vscode/issues/633#issuecomment-454090714)
+  - [x] [Source Diff Tool](https://developer.salesforce.com/tools/vscode/articles/user-guide/source-diff)
+  - [ ] [Detect Conflicts on Deploy/Retrieve](https://github.com/forcedotcom/salesforcedx-vscode/issues/971#issuecomment-454090714)
   - [x] [Org Browser](https://github.com/forcedotcom/salesforcedx-vscode/issues/862)
 - [ ] :rocket: [Deployment Speed]()
 - [x] [Deploy on Save](https://github.com/forcedotcom/salesforcedx-vscode/issues/577)
 - [ ] [System Environment Check](https://github.com/forcedotcom/salesforcedx-vscode/issues/902)
+- [x] [VS Code Remote Containers](https://developer.salesforce.com/tools/vscode/articles/user-guide/remote-development)
 
 ### Productivity
 
@@ -63,13 +66,13 @@ Legend of annotations:
 ### Code
 
 - [x] [Apex Code Folding Regions](https://github.com/forcedotcom/salesforcedx-vscode/issues/508)
-- [x] Apex Code Refactoring (https://forcedotcom.github.io/salesforcedx-vscode/articles/apex/refactoring)
+- [x] Apex Code Refactoring (https://developer.salesforce.com/tools/vscode/articles/apex/refactoring)
   - [x] Rename symbol
   - [x] Extract Variable/Constant
   - [x] Extract Method
   - [x] Declare Missing Methods
 - [x] Improved Aura Language Support
-- [x] [Lightning Web Components Extenstion](https://forcedotcom.github.io/salesforcedx-vscode/articles/frameworks/lwc)
+- [x] [Lightning Web Components Extenstion](https://developer.salesforce.com/tools/vscode/articles/frameworks/lwc)
 - [ ] :rocket: [Apex Code Completion Improvements](https://github.com/forcedotcom/salesforcedx-vscode/issues/575)
 - [ ] [Improved Apex Language Support for ".apex" execute anonymous files](https://github.com/forcedotcom/salesforcedx-vscode/issues/441)
 - [x] [Apex Code Formatting](https://github.com/forcedotcom/salesforcedx-vscode/issues/95)
