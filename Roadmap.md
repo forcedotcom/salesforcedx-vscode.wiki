@@ -37,7 +37,7 @@ Legend of annotations:
   - [x] Preview Release
   - [ ] :rocket: General Availibility
   - [ ] :rocket: [Detect conflicts on deploy](https://github.com/forcedotcom/salesforcedx-vscode/issues/633#issuecomment-454090714)
-  - [ ] :rocket: [Org Browser & Working Sets](https://github.com/forcedotcom/salesforcedx-vscode/issues/862)
+  - [x] [Org Browser](https://github.com/forcedotcom/salesforcedx-vscode/issues/862)
 - [ ] :rocket: [Deployment Speed]()
 - [x] [Deploy on Save](https://github.com/forcedotcom/salesforcedx-vscode/issues/577)
 - [ ] [System Environment Check](https://github.com/forcedotcom/salesforcedx-vscode/issues/902)
@@ -58,7 +58,7 @@ Legend of annotations:
   - [ ] [SOQL Query Results View](https://github.com/forcedotcom/salesforcedx-vscode/issues/627)
   - [ ] [SOQL Query Builder](#)
 - [x] Show deploy errors in problems view for Deploy/Push
-- [ ] :rocket: LWC Local Development
+- [x] [LWC Local Development](https://developer.salesforce.com/tools/vscode/articles/lwc/localdev)
 
 ### Code
 
@@ -88,5 +88,4 @@ Legend of annotations:
 ### Documentation
 
 - [x] [Migrating from Force.com IDE to VS Code](https://forcedotcom.github.io/salesforcedx-vscode/articles/getting-started/migrate-from-forcecom-ide)
-- [ ] Migrating from Mavens Mate to VS Code
 - [x] [Getting Started Tutorial](https://forcedotcom.github.io/salesforcedx-vscode/articles/getting-started/first-project)
