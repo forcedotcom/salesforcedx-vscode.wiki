@@ -60,6 +60,14 @@ Legend of annotations:
   - [ ] :rocket: [SOQL Grammar & Language Server](https://github.com/forcedotcom/salesforcedx-vscode/issues/626)
   - [ ] [SOQL Query Results View](https://github.com/forcedotcom/salesforcedx-vscode/issues/627)
   - [ ] [SOQL Query Builder](#)
+  - [ ] [SOQL Bug - LIKE/INCLUDES not auto-completing](https://github.com/forcedotcom/salesforcedx-vscode/issues/1743)
+  - [ ] [SOQL Bug - Restrict situations where the SOQL Snippet appears as an auto-complete option](https://github.com/forcedotcom/salesforcedx-vscode/issues/1748)
+  - [ ] [SOQL Bug - Auto complete does not always work as expected for identifiers with multiple tokens] - (https://github.com/forcedotcom/salesforcedx-vscode/issues/1742)
+  - [ ] [SOQL Bug - ASC/DESC Token Restrictions](https://github.com/forcedotcom/salesforcedx-vscode/issues/1746)
+  - [ ] [SOQL Bug - OFFSET and LIMIT Context Restriction](https://github.com/forcedotcom/salesforcedx-vscode/issues/1745)
+  - [ ] [SOQL Bug - Tokens with multiple words don't always auto-complete as expected](https://github.com/forcedotcom/salesforcedx-vscode/issues/1749)
+  - [ ] [SOQL Bug - GROUP BY Token Restrictions](https://github.com/forcedotcom/salesforcedx-vscode/issues/1747)
+  - [ ] [SOQL Bug - Unexpected Auto-complete results for NOT NOT queries](https://github.com/forcedotcom/salesforcedx-vscode/issues/1744)
 - [x] Show deploy errors in problems view for Deploy/Push
 - [x] [LWC Local Development](https://developer.salesforce.com/tools/vscode/articles/lwc/localdev)
 
