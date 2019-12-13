@@ -68,7 +68,6 @@ Legend of annotations:
     - [ ] [OFFSET and LIMIT Context Restriction](https://github.com/forcedotcom/salesforcedx-vscode/issues/1745)
     - [ ] [Tokens with multiple words don't always auto-complete as expected](https://github.com/forcedotcom/salesforcedx-vscode/issues/1749)
     - [ ] [GROUP BY Token Restrictions](https://github.com/forcedotcom/salesforcedx-vscode/issues/1747)
-    - [ ] [Unexpected Auto-complete results for NOT NOT queries](https://github.com/forcedotcom/salesforcedx-vscode/issues/1744)
 - [x] Show deploy errors in problems view for Deploy/Push
 - [x] [LWC Local Development](https://developer.salesforce.com/tools/vscode/articles/lwc/localdev)
 
