@@ -2,4 +2,3 @@ Welcome to the Salesforce Extensions for Visual Studio Code wiki. This wiki is p
 
 * **[Documentation](https://developer.salesforce.com/tools/vscode)**
 * **[Roadmap](Roadmap)**
-* **[Iteration Plans](Iteration-Plans)**
