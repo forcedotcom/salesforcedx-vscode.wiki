@@ -40,8 +40,8 @@ Legend of annotations:
 ### Productivity
 
 - 💪  [Project Create & Template Experience](https://github.com/forcedotcom/salesforcedx-vscode/issues/851)
-       -  [Unified Create From Template Command](https://github.com/forcedotcom/salesforcedx-vscode/issues/901)
-       -  [Create Static Resources Command](https://github.com/forcedotcom/salesforcedx-vscode/issues/471)
+    -  [Unified Create From Template Command](https://github.com/forcedotcom/salesforcedx-vscode/issues/901)
+    -  [Create Static Resources Command](https://github.com/forcedotcom/salesforcedx-vscode/issues/471)
 
 - :rocket: Local Development
     - :rocket: LWC GA
