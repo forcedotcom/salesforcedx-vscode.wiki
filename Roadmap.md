@@ -47,7 +47,7 @@ Legend of annotations:
     - :rocket: LWC GA
     - :rocket: LWC Mobile preview
     -  💪  Flexipages
--  Evergreen Functions tooling
+- Functions tooling
 - :rocket: SLDS Validator in the Extension Pack
 - 💪  **Org Management**
     - [Delete & Clean Scratch Orgs](https://github.com/forcedotcom/salesforcedx-vscode/issues/624)
