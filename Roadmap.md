@@ -33,6 +33,7 @@ Legend of annotations:
     - Enhance with info on When the metadata was modified locally, When the metadata was modified on the org & Who modified the metadata on the org
 
 - :rocket: **Deployment & Retrieval Speed** - We’re starting with Single File and then expanding to the rest.  You won’t see a difference except speed.  [Here’s the latest on Single Files and how you can try it out.](https://developer.salesforce.com/tools/vscode/ja/user-guide/perf-enhancements/#site-main-content)
+- :rocket: Extension Activation speed - [Improvements to make the extensions activate faster.](https://github.com/forcedotcom/salesforcedx-vscode/issues/2295)  This is especially important for users with machines that have limited horsepower.
 - [System Environment Check](https://github.com/forcedotcom/salesforcedx-vscode/issues/902)
 - Source Diff - Expand [the current Diff against an Org](https://developer.salesforce.com/tools/vscode/en/user-guide/source-diff/#site-main-content) to all metadata types.  
 - Help for Missing SObjects info in your project
@@ -45,7 +46,7 @@ Legend of annotations:
 
 - :rocket: Local Development
     - :rocket: LWC GA
-    - :rocket: LWC Mobile preview
+    - ✔️ LWC Mobile preview
     -  💪  Flexipages
 - Functions tooling
 - :rocket: SLDS Validator in the Extension Pack
@@ -71,7 +72,7 @@ Legend of annotations:
         - apex:test:report
         - apex:log:tail
 -  [Improved Apex Language Support for ".apex" execute anonymous files](https://github.com/forcedotcom/salesforcedx-vscode/issues/441)
--  **SOQL Language Features & Tools**
+- :rocket: **SOQL Language Features & Tools**
      - [SOQL Grammar & Language Server](https://github.com/forcedotcom/salesforcedx-vscode/issues/626)
      - [SOQL Query Results View](https://github.com/forcedotcom/salesforcedx-vscode/issues/627)
      - [SOQL Query Builder](https://github.com/forcedotcom/salesforcedx-vscode/wiki/Roadmap#)
@@ -87,7 +88,7 @@ Legend of annotations:
 ### Test & Debug
 
 - :rocket: Request ID in Debug Logs - [The Request ID exposed through Apex Finalizers](https://releasenotes.docs.salesforce.com/en-us/summer20/release-notes/rn_apex.htm?edition=&impact=) will be added to debug logs.  Request ID is coming with Summer ‘20.
-- [Simplified path to the Replay Debugger: Debug Tests](https://github.com/forcedotcom/salesforcedx-vscode/issues/625)
+- :rocket: [Simplified path to the Replay Debugger: Debug Tests](https://github.com/forcedotcom/salesforcedx-vscode/issues/625)
 - Better Log View
 
 ### Documentation
