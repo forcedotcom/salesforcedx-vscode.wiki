@@ -36,7 +36,7 @@ Legend of annotations:
 - :rocket: Extension Activation speed - [Improvements to make the extensions activate faster.](https://github.com/forcedotcom/salesforcedx-vscode/issues/2295)  This is especially important for users with machines that have limited horsepower.
 - [System Environment Check](https://github.com/forcedotcom/salesforcedx-vscode/issues/902)
 - Source Diff - Expand [the current Diff against an Org](https://developer.salesforce.com/tools/vscode/en/user-guide/source-diff/#site-main-content) to all metadata types.  
-- Help for Missing SObjects info in your project
+- ✔️ Help for Missing SObjects info in your project
 
 ### Productivity
 
@@ -48,8 +48,8 @@ Legend of annotations:
     - :rocket: LWC GA
     - ✔️ LWC Mobile preview
     -  💪  Flexipages
-- Functions tooling
-- :rocket: SLDS Validator in the Extension Pack
+- :rocket: Functions tooling
+- ✔️ SLDS Validator in the Extension Pack
 - 💪  **Org Management**
     - [Delete & Clean Scratch Orgs](https://github.com/forcedotcom/salesforcedx-vscode/issues/624)
     - [Switch Orgs when Switching Branches](https://github.com/forcedotcom/salesforcedx-vscode/issues/689)
@@ -87,9 +87,9 @@ Legend of annotations:
 
 ### Test & Debug
 
-- :rocket: Request ID in Debug Logs - [The Request ID exposed through Apex Finalizers](https://releasenotes.docs.salesforce.com/en-us/summer20/release-notes/rn_apex.htm?edition=&impact=) will be added to debug logs.  Request ID is coming with Summer ‘20.
+- ✔️ Request ID in Debug Logs - [The Request ID exposed through Apex Finalizers](https://releasenotes.docs.salesforce.com/en-us/summer20/release-notes/rn_apex.htm?edition=&impact=) will be added to debug logs.  Request ID is coming with Summer ‘20.
 - :rocket: [Simplified path to the Replay Debugger: Debug Tests](https://github.com/forcedotcom/salesforcedx-vscode/issues/625)
-- Better Log View
+- :rocket: Better Log View
 
 ### Documentation
 
