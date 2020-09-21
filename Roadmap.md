@@ -32,7 +32,7 @@ Legend of annotations:
     - :rocket: Detect & show file differences upon Deploy / Retrieve
     - Enhance with info on When the metadata was modified locally, When the metadata was modified on the org & Who modified the metadata on the org
 
-- :rocket: **Deployment & Retrieval Speed** - We’re starting with Single File and then expanding to the rest.  You won’t see a difference except speed.  [Here’s the latest on Single Files and how you can try it out.](https://developer.salesforce.com/tools/vscode/ja/user-guide/perf-enhancements/#site-main-content)
+- :rocket: **Deployment & Retrieval Speed** - We started with Single File and will soon be expanding to the rest.  You won’t see a difference except speed.  [Here’s the latest on these Perf Enhancements and how you can try it out.](https://developer.salesforce.com/tools/vscode/en/user-guide/perf-enhancements)
 - :rocket: Extension Activation speed - [Improvements to make the extensions activate faster.](https://github.com/forcedotcom/salesforcedx-vscode/issues/2295)  This is especially important for users with machines that have limited horsepower.
 - [System Environment Check](https://github.com/forcedotcom/salesforcedx-vscode/issues/902)
 - Source Diff - Expand [the current Diff against an Org](https://developer.salesforce.com/tools/vscode/en/user-guide/source-diff/#site-main-content) to all metadata types.  
