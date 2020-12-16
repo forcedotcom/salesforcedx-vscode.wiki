@@ -32,11 +32,10 @@ Legend of annotations:
     - :rocket: Detect & show file differences upon Deploy / Retrieve
     - Enhance with info on When the metadata was modified locally, When the metadata was modified on the org & Who modified the metadata on the org
 
-- :rocket: **Deployment & Retrieval Speed** - We started with Single File and will soon be expanding to the rest.  You won’t see a difference except speed.  [Here’s the latest on these Perf Enhancements and how you can try it out.](https://developer.salesforce.com/tools/vscode/en/user-guide/perf-enhancements)
-- :rocket: Extension Activation speed - [Improvements to make the extensions activate faster.](https://github.com/forcedotcom/salesforcedx-vscode/issues/2295)  This is especially important for users with machines that have limited horsepower.
+- :rocket: Deployment & Retrieval Speed - We started with Single File scenarios and are finishing work to cover all scenarios.  You won’t see a difference except speed.  [Here’s the latest on these Perf Enhancements and how you can try it out.](https://developer.salesforce.com/tools/vscode/en/user-guide/perf-enhancements)
+- :rocket: Performance - Extension Activation speed and CPU Usage - We're working on improvements to make the extensions activate faster, which can manifest in [issues like this one](https://github.com/forcedotcom/salesforcedx-vscode/issues/2295).  We also have related work in flight to improve performance after activation, which can manifest in [issues like this one.](https://github.com/forcedotcom/salesforcedx-vscode/issues/2410)  This is especially important for users with machines that have limited horsepower.
 - [System Environment Check](https://github.com/forcedotcom/salesforcedx-vscode/issues/902)
 - Source Diff - Expand [the current Diff against an Org](https://developer.salesforce.com/tools/vscode/en/user-guide/source-diff/#site-main-content) to all metadata types.  
-- ✔️ Help for Missing SObjects info in your project
 
 ### Productivity
 
@@ -48,48 +47,41 @@ Legend of annotations:
     - :rocket: LWC GA
     - ✔️ LWC Mobile preview
     -  💪  Flexipages
-- :rocket: Functions tooling
-- ✔️ SLDS Validator in the Extension Pack
-- 💪  **Org Management**
-    - [Delete & Clean Scratch Orgs](https://github.com/forcedotcom/salesforcedx-vscode/issues/624)
-    - [Switch Orgs when Switching Branches](https://github.com/forcedotcom/salesforcedx-vscode/issues/689)
+- :rocket: Functions tooling for GA
+-  Org Management
+    - ✔️ [Delete & Clean Scratch Orgs](https://github.com/forcedotcom/salesforcedx-vscode/issues/624)
+    - 💪 [Switch Orgs when Switching Branches](https://github.com/forcedotcom/salesforcedx-vscode/issues/689)
+    - More flexibility to see schema and other info in Org Browser
+    - Expand Org Browser to be able to peek into scratch orgs
+- Manifest generator tool
 
 
 ### Code
 
-- :rocket: **Apex Code Completion Improvements** - 
+- :rocket: Apex Code Completion Improvements - 
     - Improved suggestions
     - Improve performance on large projects
 
 
 - :rocket: Apex Commands Updates - two parts:
-    - [Code Coverage updates](https://github.com/forcedotcom/salesforcedx-vscode/issues/2224)
+    - :rocket: [Code Coverage updates](https://github.com/forcedotcom/salesforcedx-vscode/issues/2224)
     - Rewrite of Apex Commands - Most will work the same, but changes to human-readable output of Code Coverage for test & report commands (see spec above)
-        - apex:log:get
-        - apex:log:list
-        - apex:execute
-        - apex:test:run
-        - apex:test:report
+        - ✔️ apex:log:get
+        - ✔️ apex:log:list
+        - ✔️ apex:execute
+        - :rocket: apex:test:run
+        - :rocket: apex:test:report
         - apex:log:tail
--  [Improved Apex Language Support for ".apex" execute anonymous files](https://github.com/forcedotcom/salesforcedx-vscode/issues/441)
-- :rocket: **SOQL Language Features & Tools**
-     - [SOQL Grammar & Language Server](https://github.com/forcedotcom/salesforcedx-vscode/issues/626)
-     - [SOQL Query Results View](https://github.com/forcedotcom/salesforcedx-vscode/issues/627)
-     - [SOQL Query Builder](https://github.com/forcedotcom/salesforcedx-vscode/wiki/Roadmap#)
-     - SOQL Bugs:
-          -  [LIKE/INCLUDES not auto-completing](https://github.com/forcedotcom/salesforcedx-vscode/issues/1743)
-          -  [Restrict situations where the SOQL Snippet appears as an auto-complete option](https://github.com/forcedotcom/salesforcedx-vscode/issues/1748)
-          -  [Auto complete does not always work as expected for identifiers with multiple tokens](https://github.com/forcedotcom/salesforcedx-vscode/issues/1742)
-          -  [ASC/DESC Token Restrictions](https://github.com/forcedotcom/salesforcedx-vscode/issues/1746)
-          -  [OFFSET and LIMIT Context Restriction](https://github.com/forcedotcom/salesforcedx-vscode/issues/1745)
-          -  [Tokens with multiple words don't always auto-complete as expected](https://github.com/forcedotcom/salesforcedx-vscode/issues/1749)
-          -  [GROUP BY Token Restrictions](https://github.com/forcedotcom/salesforcedx-vscode/issues/1747)
+- :rocket: SOQL Language Features & Tools
+     - :rocket: SOQL Query Builder - https://marketplace.visualstudio.com/items?itemName=salesforce.salesforcedx-vscode-soql
+     - :rocket: SOQL Query Results View
+     - :rocket: SOQL Grammar & Language Server
 
 ### Test & Debug
 
 - ✔️ Request ID in Debug Logs - [The Request ID exposed through Apex Finalizers](https://releasenotes.docs.salesforce.com/en-us/summer20/release-notes/rn_apex.htm?edition=&impact=) will be added to debug logs.  Request ID is coming with Summer ‘20.
 - :rocket: [Simplified path to the Replay Debugger: Debug Tests](https://github.com/forcedotcom/salesforcedx-vscode/issues/625)
-- :rocket: Better Log View
+- ✔️ Better Log View - https://marketplace.visualstudio.com/items?itemName=financialforce.lana
 
 ### Documentation
 
