@@ -32,10 +32,10 @@ Legend of annotations:
     - :rocket: Detect & show file differences upon Deploy / Retrieve
     - Enhance with info on When the metadata was modified locally, When the metadata was modified on the org & Who modified the metadata on the org
 
-- :rocket: Deployment & Retrieval Speed - We started with Single File scenarios and are finishing work to cover all scenarios.  You won’t see a difference except speed.  [Here’s the latest on these Perf Enhancements and how you can try it out.](https://developer.salesforce.com/tools/vscode/en/user-guide/perf-enhancements)
-- :rocket: Performance - Extension Activation speed and CPU Usage - We're working on improvements to make the extensions activate faster, which can manifest in [issues like this one](https://github.com/forcedotcom/salesforcedx-vscode/issues/2295).  We also have related work in flight to improve performance after activation, which can manifest in [issues like this one.](https://github.com/forcedotcom/salesforcedx-vscode/issues/2410)  This is especially important for users with machines that have limited horsepower.
-- [System Environment Check](https://github.com/forcedotcom/salesforcedx-vscode/issues/902)
-- Source Diff - Expand [the current Diff against an Org](https://developer.salesforce.com/tools/vscode/en/user-guide/source-diff/#site-main-content) to all metadata types.  
+- :rocket: Deployment & Retrieval Speed - All Deploy & Retrieve commands are available in a new library.  You won’t see a difference except speed.  [Here’s the latest on these Perf Enhancements and how you can try it out](https://developer.salesforce.com/tools/vscode/en/user-guide/perf-enhancements).
+- :rocket: Performance - Extension Activation speed and CPU Usage - We're working on improvements to make the extensions activate faster, which can manifest in [issues like this one](https://github.com/forcedotcom/salesforcedx-vscode/issues/2295).  We also have related work in flight to improve Apex performance, especially for large projects.  This can manifest in issues like [2410](https://github.com/forcedotcom/salesforcedx-vscode/issues/2410) or [2803](https://github.com/forcedotcom/salesforcedx-vscode/issues/2803).  This is especially important for users with machines that have limited horsepower.
+- Source Diff - Expand [the current Diff against an Org](https://developer.salesforce.com/tools/vscode/en/user-guide/source-diff/#site-main-content) to all metadata types. 
+- Streamlined settings - Make it simpler to see your options for the Salesforce extensions and customize it to your preferences. 
 
 ### Productivity
 
@@ -43,14 +43,9 @@ Legend of annotations:
     -  [Unified Create From Template Command](https://github.com/forcedotcom/salesforcedx-vscode/issues/901)
     -  [Create Static Resources Command](https://github.com/forcedotcom/salesforcedx-vscode/issues/471)
 
-- :rocket: Local Development
-    - :rocket: LWC GA
-    - ✔️ LWC Mobile preview
-    -  💪  Flexipages
-- :rocket: Functions tooling for GA
+- LWC - Intellisense improvements
+- :rocket: Functions Tooling
 -  Org Management
-    - ✔️ [Delete & Clean Scratch Orgs](https://github.com/forcedotcom/salesforcedx-vscode/issues/624)
-    - 💪 [Switch Orgs when Switching Branches](https://github.com/forcedotcom/salesforcedx-vscode/issues/689)
     - More flexibility to see schema and other info in Org Browser
     - Expand Org Browser to be able to peek into scratch orgs
 - Manifest generator tool
@@ -61,17 +56,12 @@ Legend of annotations:
 - :rocket: Apex Code Completion Improvements - 
     - Improved suggestions
     - Improve performance on large projects
+    - Improve code completion for inline SOQL
 
 
 - :rocket: Apex Commands Updates - two parts:
     - :rocket: [Code Coverage updates](https://github.com/forcedotcom/salesforcedx-vscode/issues/2224)
-    - Rewrite of Apex Commands - Most will work the same, but changes to human-readable output of Code Coverage for test & report commands (see spec above)
-        - ✔️ apex:log:get
-        - ✔️ apex:log:list
-        - ✔️ apex:execute
-        - :rocket: apex:test:run
-        - :rocket: apex:test:report
-        - apex:log:tail
+    - Rewrite of Apex Commands - Most will work the same, but changes to human-readable output of Code Coverage for test & report commands 
 - :rocket: SOQL Language Features & Tools
      - :rocket: SOQL Query Builder - https://marketplace.visualstudio.com/items?itemName=salesforce.salesforcedx-vscode-soql
      - :rocket: SOQL Query Results View
@@ -79,7 +69,6 @@ Legend of annotations:
 
 ### Test & Debug
 
-- ✔️ Request ID in Debug Logs - [The Request ID exposed through Apex Finalizers](https://releasenotes.docs.salesforce.com/en-us/summer20/release-notes/rn_apex.htm?edition=&impact=) will be added to debug logs.  Request ID is coming with Summer ‘20.
 - :rocket: [Simplified path to the Replay Debugger: Debug Tests](https://github.com/forcedotcom/salesforcedx-vscode/issues/625)
 - ✔️ Better Log View - https://marketplace.visualstudio.com/items?itemName=financialforce.lana
 
