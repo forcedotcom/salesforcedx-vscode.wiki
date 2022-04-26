@@ -51,17 +51,19 @@ Legend of annotations:
 
 ### Code
 
-- :rocket: Apex Code Completion Improvements - 
+- :rocket: Apex Code Completion Improvements 
     - Improved suggestions
     - Improve performance on large projects
     - Improve code completion for inline SOQL
-- :rocket: LWC - Intellisense improvements -
+
+- :rocket: LWC - Intellisense improvements
     - Rename LWC Component
     - Improved suggestions
 
 - ✔️ Apex Commands Updates - two parts:
     - :rocket: [Code Coverage updates](https://github.com/forcedotcom/salesforcedx-vscode/issues/2224)
     - Rewrite of Apex Commands - Most will work the same, but changes to human-readable output of Code Coverage for test & report commands 
+
 - :rocket: SOQL Language Features & Tools
      - :rocket: SOQL Query Builder - https://marketplace.visualstudio.com/items?itemName=salesforce.salesforcedx-vscode-soql
      - :rocket: SOQL Query Results View
