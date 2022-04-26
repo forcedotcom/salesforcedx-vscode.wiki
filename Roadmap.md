@@ -28,11 +28,12 @@ Legend of annotations:
 
 ### Fundamentals
 
-- :rocket:  [Detect Differences (potential conflicts) on Deploy / Retrieve](https://github.com/forcedotcom/salesforcedx-vscode/issues/2034)
+- :rocket: Manifest generator tool
+- ✔️ [Detect Differences (potential conflicts) on Deploy / Retrieve](https://github.com/forcedotcom/salesforcedx-vscode/issues/2034)
     - :rocket: Detect & show file differences upon Deploy / Retrieve
     - Enhance with info on When the metadata was modified locally, When the metadata was modified on the org & Who modified the metadata on the org
 
-- :rocket: Deployment & Retrieval Speed - All Deploy & Retrieve commands are available in a new library.  You won’t see a difference except speed.  [Here’s the latest on these Perf Enhancements and how you can try it out](https://developer.salesforce.com/tools/vscode/en/user-guide/perf-enhancements).
+- ✔️ Deployment & Retrieval Speed - All Deploy & Retrieve commands are available in a new library.  You won’t see a difference except speed.  [Here’s the latest on these Perf Enhancements and how you can try it out](https://developer.salesforce.com/tools/vscode/en/user-guide/perf-enhancements).
 - :rocket: Performance - Extension Activation speed and CPU Usage - We're working on improvements to make the extensions activate faster, which can manifest in [issues like this one](https://github.com/forcedotcom/salesforcedx-vscode/issues/2295).  We also have related work in flight to improve Apex performance, especially for large projects.  This can manifest in issues like [2410](https://github.com/forcedotcom/salesforcedx-vscode/issues/2410) or [2803](https://github.com/forcedotcom/salesforcedx-vscode/issues/2803).  This is especially important for users with machines that have limited horsepower.
 - [Source Diff](https://github.com/forcedotcom/salesforcedx-vscode/issues/3066) - Expand [the current Diff against an Org](https://developer.salesforce.com/tools/vscode/en/user-guide/source-diff/#site-main-content) to all metadata types and enable Diff'ing an entire project against an org. 
 - Streamlined settings - Make it simpler to see your options for the Salesforce extensions and customize it to your preferences. 
@@ -42,13 +43,10 @@ Legend of annotations:
 - 💪  [Project Create & Template Experience](https://github.com/forcedotcom/salesforcedx-vscode/issues/851)
     -  [Unified Create From Template Command](https://github.com/forcedotcom/salesforcedx-vscode/issues/901)
     -  [Create Static Resources Command](https://github.com/forcedotcom/salesforcedx-vscode/issues/471)
-
-- LWC - Intellisense improvements
 - :rocket: Functions Tooling
--  Org Management
+-  :rocket: Org Management
     - More flexibility to see schema and other info in Org Browser
     - Expand Org Browser to be able to peek into scratch orgs
-- Manifest generator tool
 
 
 ### Code
@@ -57,9 +55,11 @@ Legend of annotations:
     - Improved suggestions
     - Improve performance on large projects
     - Improve code completion for inline SOQL
+- :rocket: LWC - Intellisense improvements -
+    - Rename LWC Component
+    - Improved suggestions
 
-
-- :rocket: Apex Commands Updates - two parts:
+- ✔️ Apex Commands Updates - two parts:
     - :rocket: [Code Coverage updates](https://github.com/forcedotcom/salesforcedx-vscode/issues/2224)
     - Rewrite of Apex Commands - Most will work the same, but changes to human-readable output of Code Coverage for test & report commands 
 - :rocket: SOQL Language Features & Tools
@@ -69,7 +69,7 @@ Legend of annotations:
 
 ### Test & Debug
 
-- :rocket: [Simplified path to the Replay Debugger: Debug Tests](https://github.com/forcedotcom/salesforcedx-vscode/issues/625)
+- ✔️ [Simplified path to the Replay Debugger: Debug Tests](https://github.com/forcedotcom/salesforcedx-vscode/issues/625)
 - ✔️ Better Log View - https://marketplace.visualstudio.com/items?itemName=financialforce.lana
 
 ### Documentation
