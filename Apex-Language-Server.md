@@ -1,1 +1,0 @@
-# Page moved to [documentation site](https://developer.salesforce.com/tools/vscode/en/apex/apex-overview)
