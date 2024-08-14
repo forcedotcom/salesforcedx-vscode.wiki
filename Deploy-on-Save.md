@@ -1,1 +1,0 @@
-# Page moved to [documenation site](https://forcedotcom.github.io/salesforcedx-vscode/articles/user-guide/org-development-model)
