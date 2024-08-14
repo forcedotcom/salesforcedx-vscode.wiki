@@ -1,1 +1,0 @@
-# Page moved to [documentation site](https://forcedotcom.github.io/salesforcedx-vscode/articles/getting-started/install)
