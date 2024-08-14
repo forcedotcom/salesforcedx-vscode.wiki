@@ -1,3 +1,6 @@
+**Troubleshooting**
+* [Known Issues](https://github.com/forcedotcom/salesforcedx-vscode/wiki/Known-Issues)
+
 **Project Management**
 * [Roadmap](Roadmap)
 * [Release Notes](Release-Notes)
