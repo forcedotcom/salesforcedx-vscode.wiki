@@ -8,6 +8,7 @@
 # Deploy and Retrieve
 
 # Org Browser
+* [Unable to Retrieve Name spaced metadata in OrgBrowser](https://github.com/forcedotcom/salesforcedx-vscode/issues/5651)
 
 # LWC
 
