@@ -5,12 +5,17 @@
 
 # Apex Interactive Debugger
 * [Apex Debugger fails with Unknown error when debugging certain orgs](https://issues.salesforce.com/issue/a028c00000zI0Q6/apex-debugger-fails-with-unknown-error-when-debugging-certain-orgs)
+
 # Deploy and Retrieve
 
 # Org Browser
 * [Unable to Retrieve Name spaced metadata in OrgBrowser](https://github.com/forcedotcom/salesforcedx-vscode/issues/5651)
 
 # LWC
+* [Local Development Server Deprecation Notice & Announcement #5501](https://github.com/forcedotcom/salesforcedx-vscode/issues/5501)
 
 # Packaging
 * [Salesforce Extensions for VSCode and CLI commands do not support packaging and namespaces](https://github.com/forcedotcom/salesforcedx-vscode/issues/5651)
+
+# Visualforce
+* [Go To Definition doesn't work for Visualforce](https://github.com/forcedotcom/salesforcedx-vscode/issues/4575)
