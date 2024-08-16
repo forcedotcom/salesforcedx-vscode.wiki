@@ -6,6 +6,8 @@
 # Apex Interactive Debugger
 * [Apex Debugger fails with Unknown error when debugging certain orgs](https://issues.salesforce.com/issue/a028c00000zI0Q6/apex-debugger-fails-with-unknown-error-when-debugging-certain-orgs)
 
+# Core
+* [Authorizing an Org doesn't work in Codespaces](https://github.com/forcedotcom/code-builder-feedback/wiki/Known-Gaps-and-Issues#oauth_approval_error_generic-authentication-error)
 # Deploy and Retrieve
 
 # Org Browser
