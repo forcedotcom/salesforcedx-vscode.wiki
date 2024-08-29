@@ -1,7 +1,7 @@
 # Apex
 
 # Apex Replay Debugger
-* [Support collection modification in the Apex Replay Debugger](https://ideas.salesforce.com/s/idea/a0B8W00000GdZTAUA3/support-collection-modifcation-in-the-apex-replay-debugger) - [Issue #5719](https://github.com/forcedotcom/salesforcedx-vscode/issues/5719)
+* [Modifying a collection does not update the collection variable in Variables view](https://ideas.salesforce.com/s/idea/a0B8W00000GdZTAUA3/support-collection-modifcation-in-the-apex-replay-debugger) - [Issue #5719](https://github.com/forcedotcom/salesforcedx-vscode/issues/5719)
 
 # Apex Interactive Debugger
 * [Apex Debugger fails with Unknown error when debugging certain orgs](https://issues.salesforce.com/issue/a028c00000zI0Q6/apex-debugger-fails-with-unknown-error-when-debugging-certain-orgs)
